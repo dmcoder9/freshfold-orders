@@ -1,0 +1,6595 @@
+{
+  "exportedAt": "2026-11-30T23:59:00+01:00",
+  "orders": [
+    {
+      "id": "FF-11000",
+      "serviceType": "Wash & Iron",
+      "status": "Picked up",
+      "zone": "Zone C",
+      "pickupDate": "2026-11-17",
+      "discountPercent": 0,
+      "deliveryFee": 2000.0,
+      "items": [
+        {
+          "name": "Shirt",
+          "unitPrice": 1000.0,
+          "quantity": 3
+        },
+        {
+          "name": "Native wear",
+          "unitPrice": 1850.0,
+          "quantity": 5
+        }
+      ]
+    },
+    {
+      "id": "FF-11001",
+      "serviceType": "Wash & Iron",
+      "status": "Picked up",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-08",
+      "discountPercent": 10,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Gown",
+          "unitPrice": 2250.0,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "FF-11002",
+      "serviceType": "Wash & Iron",
+      "status": "Picked up",
+      "zone": "Zone C",
+      "pickupDate": "2026-11-26",
+      "discountPercent": 10,
+      "deliveryFee": 0.0,
+      "items": [
+        {
+          "name": "Shirt",
+          "unitPrice": 1000.0,
+          "quantity": 2
+        },
+        {
+          "name": "Trousers",
+          "unitPrice": 1350.0,
+          "quantity": 5
+        },
+        {
+          "name": "Native wear",
+          "unitPrice": 1850.0,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "FF-11003",
+      "serviceType": "Wash & Fold",
+      "status": "Picked up",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-13",
+      "discountPercent": 0,
+      "deliveryFee": 0.0,
+      "items": [
+        {
+          "name": "Towel",
+          "unitPrice": 700.0,
+          "quantity": 6
+        }
+      ]
+    },
+    {
+      "id": "FF-11004",
+      "serviceType": "Iron Only",
+      "status": "Washing",
+      "zone": "Zone A",
+      "pickupDate": "2026-11-10",
+      "discountPercent": 0,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Trousers",
+          "unitPrice": 500.0,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "FF-11005",
+      "serviceType": "Wash & Iron",
+      "status": "Picked up",
+      "zone": "Zone C",
+      "pickupDate": "2026-11-23",
+      "discountPercent": 10,
+      "deliveryFee": 1000.0,
+      "items": [
+        {
+          "name": "Gown",
+          "unitPrice": 2250.0,
+          "quantity": 5
+        }
+      ]
+    },
+    {
+      "id": "FF-11006",
+      "serviceType": "Wash & Fold",
+      "status": "Ready",
+      "zone": "Zone A",
+      "pickupDate": "2026-11-12",
+      "discountPercent": 10,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Jeans",
+          "unitPrice": 1100.0,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "FF-11007",
+      "serviceType": "Wash & Iron",
+      "status": "Delivered",
+      "zone": "Zone B",
+      "pickupDate": "2026-11-26",
+      "discountPercent": 5,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Shirt",
+          "unitPrice": 1000.0,
+          "quantity": 5
+        },
+        {
+          "name": "Native wear",
+          "unitPrice": 1850.0,
+          "quantity": 6
+        }
+      ]
+    },
+    {
+      "id": "FF-11008",
+      "serviceType": "Wash & Iron",
+      "status": "Washing",
+      "zone": "Zone A",
+      "pickupDate": "2026-11-14",
+      "discountPercent": 0,
+      "deliveryFee": 0.0,
+      "items": [
+        {
+          "name": "Trousers",
+          "unitPrice": 1350.0,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "FF-11009",
+      "serviceType": "Iron Only",
+      "status": "Delivered",
+      "zone": "Zone A",
+      "pickupDate": "2026-11-04",
+      "discountPercent": 5,
+      "deliveryFee": 0.0,
+      "items": [
+        {
+          "name": "Shirt",
+          "unitPrice": 450.0,
+          "quantity": 1
+        },
+        {
+          "name": "Gown",
+          "unitPrice": 750.0,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "FF-11010",
+      "serviceType": "Wash & Iron",
+      "status": "Ready",
+      "zone": "Zone A",
+      "pickupDate": "2026-11-27",
+      "discountPercent": 0,
+      "deliveryFee": 1000.0,
+      "items": [
+        {
+          "name": "Shirt",
+          "unitPrice": 1000.0,
+          "quantity": 5
+        },
+        {
+          "name": "Trousers",
+          "unitPrice": 1350.0,
+          "quantity": 1
+        },
+        {
+          "name": "Gown",
+          "unitPrice": 2250.0,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "FF-11011",
+      "serviceType": "Wash & Fold",
+      "status": "Ready",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-22",
+      "discountPercent": 10,
+      "deliveryFee": 2000.0,
+      "items": [
+        {
+          "name": "Duvet",
+          "unitPrice": 3500.0,
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "FF-11012",
+      "serviceType": "Dry Clean",
+      "status": "Ready",
+      "zone": "Zone A",
+      "pickupDate": "2026-11-27",
+      "discountPercent": 0,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Blazer",
+          "unitPrice": 2750.0,
+          "quantity": 1
+        },
+        {
+          "name": "Agbada (3-piece)",
+          "unitPrice": 6000.0,
+          "quantity": 2
+        },
+        {
+          "name": "Suit (2-piece)",
+          "unitPrice": 4500.0,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "FF-11013",
+      "serviceType": "Wash & Iron",
+      "status": "Ready",
+      "zone": "Zone C",
+      "pickupDate": "2026-11-07",
+      "discountPercent": 0,
+      "deliveryFee": 2000.0,
+      "items": [
+        {
+          "name": "Gown",
+          "unitPrice": 2250.0,
+          "quantity": 6
+        },
+        {
+          "name": "Trousers",
+          "unitPrice": 1350.0,
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "FF-11014",
+      "serviceType": "Wash & Iron",
+      "status": "Washing",
+      "zone": "Zone C",
+      "pickupDate": "2026-11-10",
+      "discountPercent": 10,
+      "deliveryFee": 1000.0,
+      "items": [
+        {
+          "name": "Native wear",
+          "unitPrice": 1850.0,
+          "quantity": 3
+        },
+        {
+          "name": "Gown",
+          "unitPrice": 2250.0,
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "FF-11015",
+      "serviceType": "Wash & Fold",
+      "status": "Washing",
+      "zone": "Zone B",
+      "pickupDate": "2026-11-13",
+      "discountPercent": 10,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Duvet",
+          "unitPrice": 3500.0,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "FF-11016",
+      "serviceType": "Iron Only",
+      "status": "Ready",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-24",
+      "discountPercent": 10,
+      "deliveryFee": 0.0,
+      "items": [
+        {
+          "name": "Gown",
+          "unitPrice": 750.0,
+          "quantity": 6
+        },
+        {
+          "name": "Trousers",
+          "unitPrice": 500.0,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "FF-11017",
+      "serviceType": "Iron Only",
+      "status": "Washing",
+      "zone": "Zone A",
+      "pickupDate": "2026-11-21",
+      "discountPercent": 12.5,
+      "deliveryFee": 1000.0,
+      "items": [
+        {
+          "name": "Gown",
+          "unitPrice": 750.0,
+          "quantity": 2
+        },
+        {
+          "name": "Native wear",
+          "unitPrice": 650.0,
+          "quantity": 4
+        },
+        {
+          "name": "Shirt",
+          "unitPrice": 450.0,
+          "quantity": 6
+        }
+      ]
+    },
+    {
+      "id": "FF-11018",
+      "serviceType": "Iron Only",
+      "status": "Delivered",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-04",
+      "discountPercent": 0,
+      "deliveryFee": 2000.0,
+      "items": [
+        {
+          "name": "Trousers",
+          "unitPrice": 500.0,
+          "quantity": 3
+        },
+        {
+          "name": "Shirt",
+          "unitPrice": 450.0,
+          "quantity": 6
+        },
+        {
+          "name": "Gown",
+          "unitPrice": 750.0,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "FF-11019",
+      "serviceType": "Iron Only",
+      "status": "Washing",
+      "zone": "Zone A",
+      "pickupDate": "2026-11-25",
+      "discountPercent": 12.5,
+      "deliveryFee": 0.0,
+      "items": [
+        {
+          "name": "Shirt",
+          "unitPrice": 450.0,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "FF-11020",
+      "serviceType": "Iron Only",
+      "status": "Washing",
+      "zone": "Zone C",
+      "pickupDate": "2026-11-19",
+      "discountPercent": 15,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Gown",
+          "unitPrice": 750.0,
+          "quantity": 1
+        },
+        {
+          "name": "Trousers",
+          "unitPrice": 500.0,
+          "quantity": 5
+        }
+      ]
+    },
+    {
+      "id": "FF-11021",
+      "serviceType": "Dry Clean",
+      "status": "Washing",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-17",
+      "discountPercent": 0,
+      "deliveryFee": 1000.0,
+      "items": [
+        {
+          "name": "Suit (2-piece)",
+          "unitPrice": 4500.0,
+          "quantity": 5
+        }
+      ]
+    },
+    {
+      "id": "FF-11022",
+      "serviceType": "Dry Clean",
+      "status": "Picked up",
+      "zone": "Zone A",
+      "pickupDate": "2026-11-23",
+      "discountPercent": 0,
+      "deliveryFee": 1000.0,
+      "items": [
+        {
+          "name": "Gown",
+          "unitPrice": 2000.0,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "FF-11023",
+      "serviceType": "Wash & Fold",
+      "status": "Washing",
+      "zone": "Zone A",
+      "pickupDate": "2026-11-20",
+      "discountPercent": 0,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Jeans",
+          "unitPrice": 1100.0,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "FF-11024",
+      "serviceType": "Wash & Iron",
+      "status": "Washing",
+      "zone": "Zone A",
+      "pickupDate": "2026-11-22",
+      "discountPercent": 10,
+      "deliveryFee": 1000.0,
+      "items": [
+        {
+          "name": "Native wear",
+          "unitPrice": 1850.0,
+          "quantity": 2
+        },
+        {
+          "name": "Trousers",
+          "unitPrice": 1350.0,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "FF-11025",
+      "serviceType": "Wash & Iron",
+      "status": "Ready",
+      "zone": "Zone B",
+      "pickupDate": "2026-11-23",
+      "discountPercent": 0,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Shirt",
+          "unitPrice": 1000.0,
+          "quantity": 6
+        }
+      ]
+    },
+    {
+      "id": "FF-11026",
+      "serviceType": "Wash & Iron",
+      "status": "Ready",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-09",
+      "discountPercent": 0,
+      "deliveryFee": 2000.0,
+      "items": [
+        {
+          "name": "Gown",
+          "unitPrice": 2250.0,
+          "quantity": 6
+        }
+      ]
+    },
+    {
+      "id": "FF-11027",
+      "serviceType": "Wash & Iron",
+      "status": "Ready",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-24",
+      "discountPercent": 0,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Gown",
+          "unitPrice": 2250.0,
+          "quantity": 4
+        },
+        {
+          "name": "Trousers",
+          "unitPrice": 1350.0,
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "FF-11028",
+      "serviceType": "Dry Clean",
+      "status": "Washing",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-26",
+      "discountPercent": 15,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Native wear",
+          "unitPrice": 1750.0,
+          "quantity": 4
+        },
+        {
+          "name": "Agbada (3-piece)",
+          "unitPrice": 6000.0,
+          "quantity": 4
+        },
+        {
+          "name": "Suit (2-piece)",
+          "unitPrice": 4500.0,
+          "quantity": 5
+        }
+      ]
+    },
+    {
+      "id": "FF-11029",
+      "serviceType": "Wash & Fold",
+      "status": "Ready",
+      "zone": "Zone A",
+      "pickupDate": "2026-11-25",
+      "discountPercent": 0,
+      "deliveryFee": 1000.0,
+      "items": [
+        {
+          "name": "Duvet",
+          "unitPrice": 3500.0,
+          "quantity": 6
+        },
+        {
+          "name": "Trousers",
+          "unitPrice": 1200.0,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "FF-11030",
+      "serviceType": "Dry Clean",
+      "status": "Delivered",
+      "zone": "Zone A",
+      "pickupDate": "2026-11-01",
+      "discountPercent": 0,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Gown",
+          "unitPrice": 2000.0,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "FF-11031",
+      "serviceType": "Iron Only",
+      "status": "Ready",
+      "zone": "Zone A",
+      "pickupDate": "2026-11-03",
+      "discountPercent": 10,
+      "deliveryFee": 0.0,
+      "items": [
+        {
+          "name": "Gown",
+          "unitPrice": 750.0,
+          "quantity": 5
+        },
+        {
+          "name": "Trousers",
+          "unitPrice": 500.0,
+          "quantity": 2
+        },
+        {
+          "name": "Native wear",
+          "unitPrice": 650.0,
+          "quantity": 6
+        },
+        {
+          "name": "Shirt",
+          "unitPrice": 450.0,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "FF-11032",
+      "serviceType": "Wash & Fold",
+      "status": "Washing",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-04",
+      "discountPercent": 0,
+      "deliveryFee": 2000.0,
+      "items": [
+        {
+          "name": "Pillowcase",
+          "unitPrice": 300.0,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "FF-11033",
+      "serviceType": "Wash & Fold",
+      "status": "Washing",
+      "zone": "Zone A",
+      "pickupDate": "2026-11-06",
+      "discountPercent": 5,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Shirt",
+          "unitPrice": 800.0,
+          "quantity": 4
+        },
+        {
+          "name": "Pillowcase",
+          "unitPrice": 300.0,
+          "quantity": 5
+        },
+        {
+          "name": "Jeans",
+          "unitPrice": 1100.0,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "FF-11034",
+      "serviceType": "Dry Clean",
+      "status": "Delivered",
+      "zone": "Zone B",
+      "pickupDate": "2026-11-08",
+      "discountPercent": 5,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Blazer",
+          "unitPrice": 2750.0,
+          "quantity": 6
+        }
+      ]
+    },
+    {
+      "id": "FF-11035",
+      "serviceType": "Dry Clean",
+      "status": "Ready",
+      "zone": "Zone B",
+      "pickupDate": "2026-11-28",
+      "discountPercent": 10,
+      "deliveryFee": 1000.0,
+      "items": [
+        {
+          "name": "Agbada (3-piece)",
+          "unitPrice": 6000.0,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "FF-11036",
+      "serviceType": "Dry Clean",
+      "status": "Washing",
+      "zone": "Zone A",
+      "pickupDate": "2026-11-24",
+      "discountPercent": 0,
+      "deliveryFee": 2000.0,
+      "items": [
+        {
+          "name": "Blazer",
+          "unitPrice": 2750.0,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "FF-11037",
+      "serviceType": "Wash & Fold",
+      "status": "Delivered",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-11",
+      "discountPercent": 15,
+      "deliveryFee": 1000.0,
+      "items": [
+        {
+          "name": "Shirt",
+          "unitPrice": 800.0,
+          "quantity": 5
+        },
+        {
+          "name": "Trousers",
+          "unitPrice": 1200.0,
+          "quantity": 1
+        },
+        {
+          "name": "Duvet",
+          "unitPrice": 3500.0,
+          "quantity": 5
+        },
+        {
+          "name": "Towel",
+          "unitPrice": 700.0,
+          "quantity": 5
+        }
+      ]
+    },
+    {
+      "id": "FF-11038",
+      "serviceType": "Wash & Iron",
+      "status": "Delivered",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-03",
+      "discountPercent": 10,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Trousers",
+          "unitPrice": 1350.0,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "FF-11039",
+      "serviceType": "Dry Clean",
+      "status": "Delivered",
+      "zone": "Zone B",
+      "pickupDate": "2026-11-10",
+      "discountPercent": 0,
+      "deliveryFee": 0.0,
+      "items": [
+        {
+          "name": "Suit (2-piece)",
+          "unitPrice": 4500.0,
+          "quantity": 6
+        },
+        {
+          "name": "Blazer",
+          "unitPrice": 2750.0,
+          "quantity": 2
+        },
+        {
+          "name": "Agbada (3-piece)",
+          "unitPrice": 6000.0,
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "FF-11040",
+      "serviceType": "Wash & Iron",
+      "status": "Delivered",
+      "zone": "Zone A",
+      "pickupDate": "2026-11-28",
+      "discountPercent": 10,
+      "deliveryFee": 2000.0,
+      "items": [
+        {
+          "name": "Trousers",
+          "unitPrice": 1350.0,
+          "quantity": 1
+        },
+        {
+          "name": "Gown",
+          "unitPrice": 2250.0,
+          "quantity": 2
+        },
+        {
+          "name": "Native wear",
+          "unitPrice": 1850.0,
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "FF-11041",
+      "serviceType": "Dry Clean",
+      "status": "Ready",
+      "zone": "Zone C",
+      "pickupDate": "2026-11-03",
+      "discountPercent": 10,
+      "deliveryFee": 2000.0,
+      "items": [
+        {
+          "name": "Gown",
+          "unitPrice": 2000.0,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "FF-11042",
+      "serviceType": "Wash & Fold",
+      "status": "Ready",
+      "zone": "Zone A",
+      "pickupDate": "2026-11-23",
+      "discountPercent": 15,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Jeans",
+          "unitPrice": 1100.0,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "FF-11043",
+      "serviceType": "Iron Only",
+      "status": "Delivered",
+      "zone": "Zone B",
+      "pickupDate": "2026-11-23",
+      "discountPercent": 0,
+      "deliveryFee": 0.0,
+      "items": [
+        {
+          "name": "Native wear",
+          "unitPrice": 650.0,
+          "quantity": 1
+        },
+        {
+          "name": "Shirt",
+          "unitPrice": 450.0,
+          "quantity": 3
+        },
+        {
+          "name": "Trousers",
+          "unitPrice": 500.0,
+          "quantity": 4
+        },
+        {
+          "name": "Gown",
+          "unitPrice": 750.0,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "FF-11044",
+      "serviceType": "Wash & Iron",
+      "status": "Picked up",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-19",
+      "discountPercent": 10,
+      "deliveryFee": 0.0,
+      "items": [
+        {
+          "name": "Shirt",
+          "unitPrice": 1000.0,
+          "quantity": 3
+        },
+        {
+          "name": "Trousers",
+          "unitPrice": 1350.0,
+          "quantity": 6
+        },
+        {
+          "name": "Native wear",
+          "unitPrice": 1850.0,
+          "quantity": 6
+        },
+        {
+          "name": "Gown",
+          "unitPrice": 2250.0,
+          "quantity": 6
+        }
+      ]
+    },
+    {
+      "id": "FF-11045",
+      "serviceType": "Wash & Fold",
+      "status": "Ready",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-02",
+      "discountPercent": 0,
+      "deliveryFee": 1000.0,
+      "items": [
+        {
+          "name": "Jeans",
+          "unitPrice": 1100.0,
+          "quantity": 2
+        },
+        {
+          "name": "Pillowcase",
+          "unitPrice": 300.0,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "FF-11046",
+      "serviceType": "Wash & Iron",
+      "status": "Delivered",
+      "zone": "Zone B",
+      "pickupDate": "2026-11-03",
+      "discountPercent": 0,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Trousers",
+          "unitPrice": 1350.0,
+          "quantity": 1
+        },
+        {
+          "name": "Native wear",
+          "unitPrice": 1850.0,
+          "quantity": 3
+        },
+        {
+          "name": "Shirt",
+          "unitPrice": 1000.0,
+          "quantity": 6
+        }
+      ]
+    },
+    {
+      "id": "FF-11047",
+      "serviceType": "Wash & Fold",
+      "status": "Delivered",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-27",
+      "discountPercent": 0,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Trousers",
+          "unitPrice": 1200.0,
+          "quantity": 6
+        },
+        {
+          "name": "Pillowcase",
+          "unitPrice": 300.0,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "FF-11048",
+      "serviceType": "Iron Only",
+      "status": "Delivered",
+      "zone": "Zone C",
+      "pickupDate": "2026-11-22",
+      "discountPercent": 0,
+      "deliveryFee": 1000.0,
+      "items": [
+        {
+          "name": "Shirt",
+          "unitPrice": 450.0,
+          "quantity": 5
+        },
+        {
+          "name": "Native wear",
+          "unitPrice": 650.0,
+          "quantity": 6
+        }
+      ]
+    },
+    {
+      "id": "FF-11049",
+      "serviceType": "Iron Only",
+      "status": "Washing",
+      "zone": "Zone C",
+      "pickupDate": "2026-11-06",
+      "discountPercent": 0,
+      "deliveryFee": 0.0,
+      "items": [
+        {
+          "name": "Shirt",
+          "unitPrice": 450.0,
+          "quantity": 4
+        },
+        {
+          "name": "Gown",
+          "unitPrice": 750.0,
+          "quantity": 1
+        },
+        {
+          "name": "Trousers",
+          "unitPrice": 500.0,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "FF-11050",
+      "serviceType": "Wash & Fold",
+      "status": "Picked up",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-03",
+      "discountPercent": 0,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Towel",
+          "unitPrice": 700.0,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "FF-11051",
+      "serviceType": "Wash & Fold",
+      "status": "Washing",
+      "zone": "Zone C",
+      "pickupDate": "2026-11-05",
+      "discountPercent": 15,
+      "deliveryFee": 1000.0,
+      "items": [
+        {
+          "name": "Shirt",
+          "unitPrice": 800.0,
+          "quantity": 3
+        },
+        {
+          "name": "Trousers",
+          "unitPrice": 1200.0,
+          "quantity": 3
+        },
+        {
+          "name": "Jeans",
+          "unitPrice": 1100.0,
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "FF-11052",
+      "serviceType": "Dry Clean",
+      "status": "Delivered",
+      "zone": "Zone C",
+      "pickupDate": "2026-11-24",
+      "discountPercent": 12.5,
+      "deliveryFee": 2000.0,
+      "items": [
+        {
+          "name": "Agbada (3-piece)",
+          "unitPrice": 6000.0,
+          "quantity": 1
+        },
+        {
+          "name": "Native wear",
+          "unitPrice": 1750.0,
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "FF-11053",
+      "serviceType": "Wash & Iron",
+      "status": "Washing",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-02",
+      "discountPercent": 0,
+      "deliveryFee": 2000.0,
+      "items": [
+        {
+          "name": "Native wear",
+          "unitPrice": 1850.0,
+          "quantity": 5
+        },
+        {
+          "name": "Gown",
+          "unitPrice": 2250.0,
+          "quantity": 4
+        },
+        {
+          "name": "Shirt",
+          "unitPrice": 1000.0,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "FF-11054",
+      "serviceType": "Iron Only",
+      "status": "Delivered",
+      "zone": "Zone B",
+      "pickupDate": "2026-11-26",
+      "discountPercent": 0,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Trousers",
+          "unitPrice": 500.0,
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "FF-11055",
+      "serviceType": "Wash & Fold",
+      "status": "Washing",
+      "zone": "Zone B",
+      "pickupDate": "2026-11-11",
+      "discountPercent": 0,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Bedsheet",
+          "unitPrice": 1500.0,
+          "quantity": 5
+        },
+        {
+          "name": "Shirt",
+          "unitPrice": 800.0,
+          "quantity": 5
+        },
+        {
+          "name": "Duvet",
+          "unitPrice": 3500.0,
+          "quantity": 2
+        },
+        {
+          "name": "Jeans",
+          "unitPrice": 1100.0,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "FF-11056",
+      "serviceType": "Iron Only",
+      "status": "Washing",
+      "zone": "Zone A",
+      "pickupDate": "2026-11-17",
+      "discountPercent": 0,
+      "deliveryFee": 1000.0,
+      "items": [
+        {
+          "name": "Gown",
+          "unitPrice": 750.0,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "FF-11057",
+      "serviceType": "Wash & Iron",
+      "status": "Delivered",
+      "zone": "Zone B",
+      "pickupDate": "2026-11-05",
+      "discountPercent": 5,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Gown",
+          "unitPrice": 2250.0,
+          "quantity": 5
+        },
+        {
+          "name": "Shirt",
+          "unitPrice": 1000.0,
+          "quantity": 3
+        },
+        {
+          "name": "Native wear",
+          "unitPrice": 1850.0,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "FF-11058",
+      "serviceType": "Wash & Iron",
+      "status": "Ready",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-18",
+      "discountPercent": 0,
+      "deliveryFee": 2000.0,
+      "items": [
+        {
+          "name": "Gown",
+          "unitPrice": 2250.0,
+          "quantity": 5
+        },
+        {
+          "name": "Shirt",
+          "unitPrice": 1000.0,
+          "quantity": 6
+        }
+      ]
+    },
+    {
+      "id": "FF-11059",
+      "serviceType": "Dry Clean",
+      "status": "Delivered",
+      "zone": "Zone A",
+      "pickupDate": "2026-11-27",
+      "discountPercent": 10,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Native wear",
+          "unitPrice": 1750.0,
+          "quantity": 2
+        },
+        {
+          "name": "Suit (2-piece)",
+          "unitPrice": 4500.0,
+          "quantity": 2
+        },
+        {
+          "name": "Agbada (3-piece)",
+          "unitPrice": 6000.0,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "FF-11060",
+      "serviceType": "Dry Clean",
+      "status": "Delivered",
+      "zone": "Zone A",
+      "pickupDate": "2026-11-25",
+      "discountPercent": 10,
+      "deliveryFee": 1000.0,
+      "items": [
+        {
+          "name": "Agbada (3-piece)",
+          "unitPrice": 6000.0,
+          "quantity": 3
+        },
+        {
+          "name": "Gown",
+          "unitPrice": 2000.0,
+          "quantity": 5
+        }
+      ]
+    },
+    {
+      "id": "FF-11061",
+      "serviceType": "Iron Only",
+      "status": "Picked up",
+      "zone": "Zone B",
+      "pickupDate": "2026-11-07",
+      "discountPercent": 0,
+      "deliveryFee": 1000.0,
+      "items": [
+        {
+          "name": "Trousers",
+          "unitPrice": 500.0,
+          "quantity": 3
+        },
+        {
+          "name": "Gown",
+          "unitPrice": 750.0,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "FF-11062",
+      "serviceType": "Iron Only",
+      "status": "Ready",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-01",
+      "discountPercent": 10,
+      "deliveryFee": 1000.0,
+      "items": [
+        {
+          "name": "Trousers",
+          "unitPrice": 500.0,
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "FF-11063",
+      "serviceType": "Dry Clean",
+      "status": "Washing",
+      "zone": "Zone A",
+      "pickupDate": "2026-11-13",
+      "discountPercent": 10,
+      "deliveryFee": 2000.0,
+      "items": [
+        {
+          "name": "Agbada (3-piece)",
+          "unitPrice": 6000.0,
+          "quantity": 5
+        },
+        {
+          "name": "Blazer",
+          "unitPrice": 2750.0,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "FF-11064",
+      "serviceType": "Iron Only",
+      "status": "Delivered",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-09",
+      "discountPercent": 0,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Native wear",
+          "unitPrice": 650.0,
+          "quantity": 1
+        },
+        {
+          "name": "Shirt",
+          "unitPrice": 450.0,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "FF-11065",
+      "serviceType": "Wash & Iron",
+      "status": "Ready",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-04",
+      "discountPercent": 12.5,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Gown",
+          "unitPrice": 2250.0,
+          "quantity": 5
+        },
+        {
+          "name": "Trousers",
+          "unitPrice": 1350.0,
+          "quantity": 6
+        }
+      ]
+    },
+    {
+      "id": "FF-11066",
+      "serviceType": "Wash & Iron",
+      "status": "Ready",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-03",
+      "discountPercent": 0,
+      "deliveryFee": 0.0,
+      "items": [
+        {
+          "name": "Trousers",
+          "unitPrice": 1350.0,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "FF-11067",
+      "serviceType": "Wash & Iron",
+      "status": "Delivered",
+      "zone": "Zone C",
+      "pickupDate": "2026-11-26",
+      "discountPercent": 10,
+      "deliveryFee": 1000.0,
+      "items": [
+        {
+          "name": "Native wear",
+          "unitPrice": 1850.0,
+          "quantity": 4
+        },
+        {
+          "name": "Trousers",
+          "unitPrice": 1350.0,
+          "quantity": 2
+        },
+        {
+          "name": "Gown",
+          "unitPrice": 2250.0,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "FF-11068",
+      "serviceType": "Wash & Iron",
+      "status": "Delivered",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-15",
+      "discountPercent": 15,
+      "deliveryFee": 1000.0,
+      "items": [
+        {
+          "name": "Trousers",
+          "unitPrice": 1350.0,
+          "quantity": 3
+        },
+        {
+          "name": "Shirt",
+          "unitPrice": 1000.0,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "FF-11069",
+      "serviceType": "Iron Only",
+      "status": "Delivered",
+      "zone": "Zone A",
+      "pickupDate": "2026-11-01",
+      "discountPercent": 0,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Gown",
+          "unitPrice": 750.0,
+          "quantity": 3
+        },
+        {
+          "name": "Native wear",
+          "unitPrice": 650.0,
+          "quantity": 4
+        },
+        {
+          "name": "Shirt",
+          "unitPrice": 450.0,
+          "quantity": 5
+        }
+      ]
+    },
+    {
+      "id": "FF-11070",
+      "serviceType": "Wash & Fold",
+      "status": "Ready",
+      "zone": "Zone A",
+      "pickupDate": "2026-11-09",
+      "discountPercent": 0,
+      "deliveryFee": 2000.0,
+      "items": [
+        {
+          "name": "Bedsheet",
+          "unitPrice": 1500.0,
+          "quantity": 2
+        },
+        {
+          "name": "Shirt",
+          "unitPrice": 800.0,
+          "quantity": 5
+        }
+      ]
+    },
+    {
+      "id": "FF-11071",
+      "serviceType": "Wash & Iron",
+      "status": "Washing",
+      "zone": "Zone C",
+      "pickupDate": "2026-11-09",
+      "discountPercent": 0,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Trousers",
+          "unitPrice": 1350.0,
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "FF-11072",
+      "serviceType": "Wash & Iron",
+      "status": "Delivered",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-10",
+      "discountPercent": 10,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Native wear",
+          "unitPrice": 1850.0,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "FF-11073",
+      "serviceType": "Iron Only",
+      "status": "Delivered",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-05",
+      "discountPercent": 0,
+      "deliveryFee": 1000.0,
+      "items": [
+        {
+          "name": "Shirt",
+          "unitPrice": 450.0,
+          "quantity": 4
+        },
+        {
+          "name": "Native wear",
+          "unitPrice": 650.0,
+          "quantity": 1
+        },
+        {
+          "name": "Trousers",
+          "unitPrice": 500.0,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "FF-11074",
+      "serviceType": "Wash & Fold",
+      "status": "Washing",
+      "zone": "Zone A",
+      "pickupDate": "2026-11-13",
+      "discountPercent": 0,
+      "deliveryFee": 2000.0,
+      "items": [
+        {
+          "name": "Shirt",
+          "unitPrice": 800.0,
+          "quantity": 3
+        },
+        {
+          "name": "Bedsheet",
+          "unitPrice": 1500.0,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "FF-11075",
+      "serviceType": "Dry Clean",
+      "status": "Ready",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-06",
+      "discountPercent": 0,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Suit (2-piece)",
+          "unitPrice": 4500.0,
+          "quantity": 6
+        }
+      ]
+    },
+    {
+      "id": "FF-11076",
+      "serviceType": "Dry Clean",
+      "status": "Washing",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-11",
+      "discountPercent": 0,
+      "deliveryFee": 0.0,
+      "items": [
+        {
+          "name": "Agbada (3-piece)",
+          "unitPrice": 6000.0,
+          "quantity": 5
+        },
+        {
+          "name": "Native wear",
+          "unitPrice": 1750.0,
+          "quantity": 1
+        },
+        {
+          "name": "Blazer",
+          "unitPrice": 2750.0,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "FF-11077",
+      "serviceType": "Dry Clean",
+      "status": "Picked up",
+      "zone": "Zone A",
+      "pickupDate": "2026-11-21",
+      "discountPercent": 15,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Suit (2-piece)",
+          "unitPrice": 4500.0,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "FF-11078",
+      "serviceType": "Iron Only",
+      "status": "Ready",
+      "zone": "Zone C",
+      "pickupDate": "2026-11-16",
+      "discountPercent": 0,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Gown",
+          "unitPrice": 750.0,
+          "quantity": 5
+        },
+        {
+          "name": "Native wear",
+          "unitPrice": 650.0,
+          "quantity": 1
+        },
+        {
+          "name": "Shirt",
+          "unitPrice": 450.0,
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "FF-11079",
+      "serviceType": "Dry Clean",
+      "status": "Delivered",
+      "zone": "Zone B",
+      "pickupDate": "2026-11-25",
+      "discountPercent": 0,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Gown",
+          "unitPrice": 2000.0,
+          "quantity": 2
+        },
+        {
+          "name": "Blazer",
+          "unitPrice": 2750.0,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "FF-11080",
+      "serviceType": "Wash & Iron",
+      "status": "Picked up",
+      "zone": "Zone B",
+      "pickupDate": "2026-11-25",
+      "discountPercent": 15,
+      "deliveryFee": 2000.0,
+      "items": [
+        {
+          "name": "Trousers",
+          "unitPrice": 1350.0,
+          "quantity": 5
+        }
+      ]
+    },
+    {
+      "id": "FF-11081",
+      "serviceType": "Wash & Fold",
+      "status": "Ready",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-06",
+      "discountPercent": 0,
+      "deliveryFee": 1000.0,
+      "items": [
+        {
+          "name": "Bedsheet",
+          "unitPrice": 1500.0,
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "FF-11082",
+      "serviceType": "Wash & Fold",
+      "status": "Delivered",
+      "zone": "Zone C",
+      "pickupDate": "2026-11-23",
+      "discountPercent": 0,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Pillowcase",
+          "unitPrice": 300.0,
+          "quantity": 5
+        },
+        {
+          "name": "Trousers",
+          "unitPrice": 1200.0,
+          "quantity": 1
+        },
+        {
+          "name": "Towel",
+          "unitPrice": 700.0,
+          "quantity": 5
+        }
+      ]
+    },
+    {
+      "id": "FF-11083",
+      "serviceType": "Wash & Iron",
+      "status": "Washing",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-12",
+      "discountPercent": 12.5,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Shirt",
+          "unitPrice": 1000.0,
+          "quantity": 5
+        }
+      ]
+    },
+    {
+      "id": "FF-11084",
+      "serviceType": "Wash & Iron",
+      "status": "Ready",
+      "zone": "Zone C",
+      "pickupDate": "2026-11-07",
+      "discountPercent": 0,
+      "deliveryFee": 0.0,
+      "items": [
+        {
+          "name": "Gown",
+          "unitPrice": 2250.0,
+          "quantity": 1
+        },
+        {
+          "name": "Native wear",
+          "unitPrice": 1850.0,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "FF-11085",
+      "serviceType": "Iron Only",
+      "status": "Ready",
+      "zone": "Zone A",
+      "pickupDate": "2026-11-11",
+      "discountPercent": 5,
+      "deliveryFee": 1000.0,
+      "items": [
+        {
+          "name": "Shirt",
+          "unitPrice": 450.0,
+          "quantity": 2
+        },
+        {
+          "name": "Native wear",
+          "unitPrice": 650.0,
+          "quantity": 3
+        },
+        {
+          "name": "Gown",
+          "unitPrice": 750.0,
+          "quantity": 2
+        },
+        {
+          "name": "Trousers",
+          "unitPrice": 500.0,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "FF-11086",
+      "serviceType": "Dry Clean",
+      "status": "Picked up",
+      "zone": "Zone B",
+      "pickupDate": "2026-11-01",
+      "discountPercent": 15,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Blazer",
+          "unitPrice": 2750.0,
+          "quantity": 5
+        },
+        {
+          "name": "Agbada (3-piece)",
+          "unitPrice": 6000.0,
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "FF-11087",
+      "serviceType": "Dry Clean",
+      "status": "Picked up",
+      "zone": "Zone A",
+      "pickupDate": "2026-11-03",
+      "discountPercent": 10,
+      "deliveryFee": 0.0,
+      "items": [
+        {
+          "name": "Agbada (3-piece)",
+          "unitPrice": 6000.0,
+          "quantity": 4
+        },
+        {
+          "name": "Blazer",
+          "unitPrice": 2750.0,
+          "quantity": 2
+        },
+        {
+          "name": "Native wear",
+          "unitPrice": 1750.0,
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "FF-11088",
+      "serviceType": "Wash & Iron",
+      "status": "Picked up",
+      "zone": "Zone B",
+      "pickupDate": "2026-11-18",
+      "discountPercent": 0,
+      "deliveryFee": 0.0,
+      "items": [
+        {
+          "name": "Native wear",
+          "unitPrice": 1850.0,
+          "quantity": 5
+        },
+        {
+          "name": "Gown",
+          "unitPrice": 2250.0,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "FF-11089",
+      "serviceType": "Dry Clean",
+      "status": "Washing",
+      "zone": "Zone A",
+      "pickupDate": "2026-11-17",
+      "discountPercent": 5,
+      "deliveryFee": 0.0,
+      "items": [
+        {
+          "name": "Suit (2-piece)",
+          "unitPrice": 4500.0,
+          "quantity": 4
+        },
+        {
+          "name": "Native wear",
+          "unitPrice": 1750.0,
+          "quantity": 5
+        }
+      ]
+    },
+    {
+      "id": "FF-11090",
+      "serviceType": "Dry Clean",
+      "status": "Picked up",
+      "zone": "Zone C",
+      "pickupDate": "2026-11-18",
+      "discountPercent": 0,
+      "deliveryFee": 0.0,
+      "items": [
+        {
+          "name": "Suit (2-piece)",
+          "unitPrice": 4500.0,
+          "quantity": 3
+        },
+        {
+          "name": "Native wear",
+          "unitPrice": 1750.0,
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "FF-11091",
+      "serviceType": "Dry Clean",
+      "status": "Picked up",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-15",
+      "discountPercent": 0,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Native wear",
+          "unitPrice": 1750.0,
+          "quantity": 5
+        },
+        {
+          "name": "Agbada (3-piece)",
+          "unitPrice": 6000.0,
+          "quantity": 5
+        },
+        {
+          "name": "Blazer",
+          "unitPrice": 2750.0,
+          "quantity": 5
+        }
+      ]
+    },
+    {
+      "id": "FF-11092",
+      "serviceType": "Iron Only",
+      "status": "Ready",
+      "zone": "Zone B",
+      "pickupDate": "2026-11-11",
+      "discountPercent": 5,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Gown",
+          "unitPrice": 750.0,
+          "quantity": 1
+        },
+        {
+          "name": "Native wear",
+          "unitPrice": 650.0,
+          "quantity": 5
+        }
+      ]
+    },
+    {
+      "id": "FF-11093",
+      "serviceType": "Iron Only",
+      "status": "Ready",
+      "zone": "Zone B",
+      "pickupDate": "2026-11-21",
+      "discountPercent": 0,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Shirt",
+          "unitPrice": 450.0,
+          "quantity": 3
+        },
+        {
+          "name": "Native wear",
+          "unitPrice": 650.0,
+          "quantity": 6
+        },
+        {
+          "name": "Gown",
+          "unitPrice": 750.0,
+          "quantity": 6
+        },
+        {
+          "name": "Trousers",
+          "unitPrice": 500.0,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "FF-11094",
+      "serviceType": "Iron Only",
+      "status": "Picked up",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-15",
+      "discountPercent": 10,
+      "deliveryFee": 2000.0,
+      "items": [
+        {
+          "name": "Trousers",
+          "unitPrice": 500.0,
+          "quantity": 4
+        },
+        {
+          "name": "Native wear",
+          "unitPrice": 650.0,
+          "quantity": 1
+        },
+        {
+          "name": "Gown",
+          "unitPrice": 750.0,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "FF-11095",
+      "serviceType": "Wash & Iron",
+      "status": "Delivered",
+      "zone": "Zone A",
+      "pickupDate": "2026-11-13",
+      "discountPercent": 5,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Native wear",
+          "unitPrice": 1850.0,
+          "quantity": 5
+        },
+        {
+          "name": "Shirt",
+          "unitPrice": 1000.0,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "FF-11096",
+      "serviceType": "Iron Only",
+      "status": "Delivered",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-25",
+      "discountPercent": 10,
+      "deliveryFee": 1000.0,
+      "items": [
+        {
+          "name": "Shirt",
+          "unitPrice": 450.0,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "FF-11097",
+      "serviceType": "Iron Only",
+      "status": "Picked up",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-16",
+      "discountPercent": 12.5,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Native wear",
+          "unitPrice": 650.0,
+          "quantity": 4
+        },
+        {
+          "name": "Shirt",
+          "unitPrice": 450.0,
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "FF-11098",
+      "serviceType": "Wash & Fold",
+      "status": "Washing",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-28",
+      "discountPercent": 10,
+      "deliveryFee": 0.0,
+      "items": [
+        {
+          "name": "Jeans",
+          "unitPrice": 1100.0,
+          "quantity": 6
+        },
+        {
+          "name": "Shirt",
+          "unitPrice": 800.0,
+          "quantity": 5
+        },
+        {
+          "name": "Duvet",
+          "unitPrice": 3500.0,
+          "quantity": 1
+        },
+        {
+          "name": "Bedsheet",
+          "unitPrice": 1500.0,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "FF-11099",
+      "serviceType": "Iron Only",
+      "status": "Picked up",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-22",
+      "discountPercent": 10,
+      "deliveryFee": 2000.0,
+      "items": [
+        {
+          "name": "Native wear",
+          "unitPrice": 650.0,
+          "quantity": 3
+        },
+        {
+          "name": "Gown",
+          "unitPrice": 750.0,
+          "quantity": 2
+        },
+        {
+          "name": "Trousers",
+          "unitPrice": 500.0,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "FF-11100",
+      "serviceType": "Wash & Iron",
+      "status": "Picked up",
+      "zone": "Zone B",
+      "pickupDate": "2026-11-08",
+      "discountPercent": 0,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Gown",
+          "unitPrice": 2250.0,
+          "quantity": 5
+        },
+        {
+          "name": "Shirt",
+          "unitPrice": 1000.0,
+          "quantity": 2
+        },
+        {
+          "name": "Native wear",
+          "unitPrice": 1850.0,
+          "quantity": 3
+        },
+        {
+          "name": "Trousers",
+          "unitPrice": 1350.0,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "FF-11101",
+      "serviceType": "Iron Only",
+      "status": "Picked up",
+      "zone": "Zone A",
+      "pickupDate": "2026-11-07",
+      "discountPercent": 15,
+      "deliveryFee": 0.0,
+      "items": [
+        {
+          "name": "Shirt",
+          "unitPrice": 450.0,
+          "quantity": 6
+        },
+        {
+          "name": "Native wear",
+          "unitPrice": 650.0,
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "FF-11102",
+      "serviceType": "Wash & Fold",
+      "status": "Ready",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-15",
+      "discountPercent": 10,
+      "deliveryFee": 0.0,
+      "items": [
+        {
+          "name": "Pillowcase",
+          "unitPrice": 300.0,
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "FF-11103",
+      "serviceType": "Wash & Fold",
+      "status": "Picked up",
+      "zone": "Zone B",
+      "pickupDate": "2026-11-16",
+      "discountPercent": 5,
+      "deliveryFee": 0.0,
+      "items": [
+        {
+          "name": "Towel",
+          "unitPrice": 700.0,
+          "quantity": 5
+        },
+        {
+          "name": "Jeans",
+          "unitPrice": 1100.0,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "FF-11104",
+      "serviceType": "Iron Only",
+      "status": "Ready",
+      "zone": "Zone C",
+      "pickupDate": "2026-11-20",
+      "discountPercent": 0,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Gown",
+          "unitPrice": 750.0,
+          "quantity": 2
+        },
+        {
+          "name": "Native wear",
+          "unitPrice": 650.0,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "FF-11105",
+      "serviceType": "Wash & Iron",
+      "status": "Washing",
+      "zone": "Zone A",
+      "pickupDate": "2026-11-11",
+      "discountPercent": 0,
+      "deliveryFee": 0.0,
+      "items": [
+        {
+          "name": "Shirt",
+          "unitPrice": 1000.0,
+          "quantity": 2
+        },
+        {
+          "name": "Gown",
+          "unitPrice": 2250.0,
+          "quantity": 3
+        },
+        {
+          "name": "Native wear",
+          "unitPrice": 1850.0,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "FF-11106",
+      "serviceType": "Dry Clean",
+      "status": "Washing",
+      "zone": "Zone B",
+      "pickupDate": "2026-11-14",
+      "discountPercent": 0,
+      "deliveryFee": 2000.0,
+      "items": [
+        {
+          "name": "Native wear",
+          "unitPrice": 1750.0,
+          "quantity": 4
+        },
+        {
+          "name": "Suit (2-piece)",
+          "unitPrice": 4500.0,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "FF-11107",
+      "serviceType": "Dry Clean",
+      "status": "Picked up",
+      "zone": "Zone A",
+      "pickupDate": "2026-11-14",
+      "discountPercent": 5,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Agbada (3-piece)",
+          "unitPrice": 6000.0,
+          "quantity": 2
+        },
+        {
+          "name": "Native wear",
+          "unitPrice": 1750.0,
+          "quantity": 3
+        },
+        {
+          "name": "Suit (2-piece)",
+          "unitPrice": 4500.0,
+          "quantity": 6
+        }
+      ]
+    },
+    {
+      "id": "FF-11108",
+      "serviceType": "Dry Clean",
+      "status": "Delivered",
+      "zone": "Zone B",
+      "pickupDate": "2026-11-15",
+      "discountPercent": 0,
+      "deliveryFee": 1000.0,
+      "items": [
+        {
+          "name": "Blazer",
+          "unitPrice": 2750.0,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "FF-11109",
+      "serviceType": "Wash & Iron",
+      "status": "Washing",
+      "zone": "Zone A",
+      "pickupDate": "2026-11-27",
+      "discountPercent": 0,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Shirt",
+          "unitPrice": 1000.0,
+          "quantity": 1
+        },
+        {
+          "name": "Native wear",
+          "unitPrice": 1850.0,
+          "quantity": 6
+        }
+      ]
+    },
+    {
+      "id": "FF-11110",
+      "serviceType": "Iron Only",
+      "status": "Picked up",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-03",
+      "discountPercent": 12.5,
+      "deliveryFee": 1000.0,
+      "items": [
+        {
+          "name": "Shirt",
+          "unitPrice": 450.0,
+          "quantity": 3
+        },
+        {
+          "name": "Native wear",
+          "unitPrice": 650.0,
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "FF-11111",
+      "serviceType": "Wash & Iron",
+      "status": "Ready",
+      "zone": "Zone A",
+      "pickupDate": "2026-11-11",
+      "discountPercent": 12.5,
+      "deliveryFee": 0.0,
+      "items": [
+        {
+          "name": "Trousers",
+          "unitPrice": 1350.0,
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "FF-11112",
+      "serviceType": "Dry Clean",
+      "status": "Washing",
+      "zone": "Zone A",
+      "pickupDate": "2026-11-23",
+      "discountPercent": 0,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Native wear",
+          "unitPrice": 1750.0,
+          "quantity": 4
+        },
+        {
+          "name": "Agbada (3-piece)",
+          "unitPrice": 6000.0,
+          "quantity": 2
+        },
+        {
+          "name": "Blazer",
+          "unitPrice": 2750.0,
+          "quantity": 5
+        },
+        {
+          "name": "Gown",
+          "unitPrice": 2000.0,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "FF-11113",
+      "serviceType": "Dry Clean",
+      "status": "Washing",
+      "zone": "Zone C",
+      "pickupDate": "2026-11-15",
+      "discountPercent": 0,
+      "deliveryFee": 1000.0,
+      "items": [
+        {
+          "name": "Gown",
+          "unitPrice": 2000.0,
+          "quantity": 2
+        },
+        {
+          "name": "Agbada (3-piece)",
+          "unitPrice": 6000.0,
+          "quantity": 3
+        },
+        {
+          "name": "Native wear",
+          "unitPrice": 1750.0,
+          "quantity": 4
+        },
+        {
+          "name": "Blazer",
+          "unitPrice": 2750.0,
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "FF-11114",
+      "serviceType": "Wash & Fold",
+      "status": "Ready",
+      "zone": "Zone B",
+      "pickupDate": "2026-11-10",
+      "discountPercent": 15,
+      "deliveryFee": 2000.0,
+      "items": [
+        {
+          "name": "Duvet",
+          "unitPrice": 3500.0,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "FF-11115",
+      "serviceType": "Wash & Iron",
+      "status": "Washing",
+      "zone": "Zone A",
+      "pickupDate": "2026-11-11",
+      "discountPercent": 12.5,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Gown",
+          "unitPrice": 2250.0,
+          "quantity": 5
+        }
+      ]
+    },
+    {
+      "id": "FF-11116",
+      "serviceType": "Wash & Iron",
+      "status": "Ready",
+      "zone": "Zone C",
+      "pickupDate": "2026-11-23",
+      "discountPercent": 10,
+      "deliveryFee": 1000.0,
+      "items": [
+        {
+          "name": "Native wear",
+          "unitPrice": 1850.0,
+          "quantity": 2
+        },
+        {
+          "name": "Trousers",
+          "unitPrice": 1350.0,
+          "quantity": 5
+        },
+        {
+          "name": "Gown",
+          "unitPrice": 2250.0,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "FF-11117",
+      "serviceType": "Dry Clean",
+      "status": "Picked up",
+      "zone": "Zone C",
+      "pickupDate": "2026-11-20",
+      "discountPercent": 0,
+      "deliveryFee": 0.0,
+      "items": [
+        {
+          "name": "Gown",
+          "unitPrice": 2000.0,
+          "quantity": 5
+        }
+      ]
+    },
+    {
+      "id": "FF-11118",
+      "serviceType": "Wash & Iron",
+      "status": "Ready",
+      "zone": "Zone A",
+      "pickupDate": "2026-11-18",
+      "discountPercent": 0,
+      "deliveryFee": 2000.0,
+      "items": [
+        {
+          "name": "Shirt",
+          "unitPrice": 1000.0,
+          "quantity": 6
+        },
+        {
+          "name": "Gown",
+          "unitPrice": 2250.0,
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "FF-11119",
+      "serviceType": "Wash & Iron",
+      "status": "Picked up",
+      "zone": "Zone B",
+      "pickupDate": "2026-11-05",
+      "discountPercent": 0,
+      "deliveryFee": 1000.0,
+      "items": [
+        {
+          "name": "Trousers",
+          "unitPrice": 1350.0,
+          "quantity": 4
+        },
+        {
+          "name": "Gown",
+          "unitPrice": 2250.0,
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "FF-11120",
+      "serviceType": "Wash & Fold",
+      "status": "Picked up",
+      "zone": "Zone A",
+      "pickupDate": "2026-11-28",
+      "discountPercent": 10,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Trousers",
+          "unitPrice": 1200.0,
+          "quantity": 5
+        }
+      ]
+    },
+    {
+      "id": "FF-11121",
+      "serviceType": "Dry Clean",
+      "status": "Washing",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-05",
+      "discountPercent": 15,
+      "deliveryFee": 1000.0,
+      "items": [
+        {
+          "name": "Native wear",
+          "unitPrice": 1750.0,
+          "quantity": 1
+        },
+        {
+          "name": "Blazer",
+          "unitPrice": 2750.0,
+          "quantity": 6
+        }
+      ]
+    },
+    {
+      "id": "FF-11122",
+      "serviceType": "Wash & Fold",
+      "status": "Ready",
+      "zone": "Zone C",
+      "pickupDate": "2026-11-22",
+      "discountPercent": 10,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Towel",
+          "unitPrice": 700.0,
+          "quantity": 3
+        },
+        {
+          "name": "Bedsheet",
+          "unitPrice": 1500.0,
+          "quantity": 6
+        },
+        {
+          "name": "Duvet",
+          "unitPrice": 3500.0,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "FF-11123",
+      "serviceType": "Wash & Iron",
+      "status": "Delivered",
+      "zone": "Zone B",
+      "pickupDate": "2026-11-09",
+      "discountPercent": 5,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Native wear",
+          "unitPrice": 1850.0,
+          "quantity": 5
+        },
+        {
+          "name": "Trousers",
+          "unitPrice": 1350.0,
+          "quantity": 6
+        },
+        {
+          "name": "Gown",
+          "unitPrice": 2250.0,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "FF-11124",
+      "serviceType": "Wash & Iron",
+      "status": "Ready",
+      "zone": "Zone B",
+      "pickupDate": "2026-11-02",
+      "discountPercent": 10,
+      "deliveryFee": 1000.0,
+      "items": [
+        {
+          "name": "Native wear",
+          "unitPrice": 1850.0,
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "FF-11125",
+      "serviceType": "Iron Only",
+      "status": "Delivered",
+      "zone": "Zone C",
+      "pickupDate": "2026-11-21",
+      "discountPercent": 5,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Trousers",
+          "unitPrice": 500.0,
+          "quantity": 2
+        },
+        {
+          "name": "Shirt",
+          "unitPrice": 450.0,
+          "quantity": 3
+        },
+        {
+          "name": "Gown",
+          "unitPrice": 750.0,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "FF-11126",
+      "serviceType": "Iron Only",
+      "status": "Washing",
+      "zone": "Zone A",
+      "pickupDate": "2026-11-27",
+      "discountPercent": 0,
+      "deliveryFee": 0.0,
+      "items": [
+        {
+          "name": "Native wear",
+          "unitPrice": 650.0,
+          "quantity": 6
+        },
+        {
+          "name": "Trousers",
+          "unitPrice": 500.0,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "FF-11127",
+      "serviceType": "Dry Clean",
+      "status": "Picked up",
+      "zone": "Zone B",
+      "pickupDate": "2026-11-16",
+      "discountPercent": 10,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Suit (2-piece)",
+          "unitPrice": 4500.0,
+          "quantity": 5
+        },
+        {
+          "name": "Gown",
+          "unitPrice": 2000.0,
+          "quantity": 5
+        }
+      ]
+    },
+    {
+      "id": "FF-11128",
+      "serviceType": "Dry Clean",
+      "status": "Ready",
+      "zone": "Zone C",
+      "pickupDate": "2026-11-12",
+      "discountPercent": 10,
+      "deliveryFee": 1000.0,
+      "items": [
+        {
+          "name": "Native wear",
+          "unitPrice": 1750.0,
+          "quantity": 6
+        }
+      ]
+    },
+    {
+      "id": "FF-11129",
+      "serviceType": "Wash & Fold",
+      "status": "Delivered",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-24",
+      "discountPercent": 10,
+      "deliveryFee": 0.0,
+      "items": [
+        {
+          "name": "Pillowcase",
+          "unitPrice": 300.0,
+          "quantity": 3
+        },
+        {
+          "name": "Bedsheet",
+          "unitPrice": 1500.0,
+          "quantity": 2
+        },
+        {
+          "name": "Shirt",
+          "unitPrice": 800.0,
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "FF-11130",
+      "serviceType": "Wash & Iron",
+      "status": "Ready",
+      "zone": "Zone C",
+      "pickupDate": "2026-11-20",
+      "discountPercent": 0,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Shirt",
+          "unitPrice": 1000.0,
+          "quantity": 3
+        },
+        {
+          "name": "Trousers",
+          "unitPrice": 1350.0,
+          "quantity": 5
+        },
+        {
+          "name": "Gown",
+          "unitPrice": 2250.0,
+          "quantity": 5
+        }
+      ]
+    },
+    {
+      "id": "FF-11131",
+      "serviceType": "Dry Clean",
+      "status": "Delivered",
+      "zone": "Zone C",
+      "pickupDate": "2026-11-19",
+      "discountPercent": 0,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Native wear",
+          "unitPrice": 1750.0,
+          "quantity": 5
+        },
+        {
+          "name": "Gown",
+          "unitPrice": 2000.0,
+          "quantity": 5
+        }
+      ]
+    },
+    {
+      "id": "FF-11132",
+      "serviceType": "Iron Only",
+      "status": "Washing",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-02",
+      "discountPercent": 0,
+      "deliveryFee": 0.0,
+      "items": [
+        {
+          "name": "Gown",
+          "unitPrice": 750.0,
+          "quantity": 5
+        },
+        {
+          "name": "Shirt",
+          "unitPrice": 450.0,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "FF-11133",
+      "serviceType": "Dry Clean",
+      "status": "Washing",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-26",
+      "discountPercent": 10,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Agbada (3-piece)",
+          "unitPrice": 6000.0,
+          "quantity": 3
+        },
+        {
+          "name": "Native wear",
+          "unitPrice": 1750.0,
+          "quantity": 5
+        }
+      ]
+    },
+    {
+      "id": "FF-11134",
+      "serviceType": "Wash & Iron",
+      "status": "Washing",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-02",
+      "discountPercent": 15,
+      "deliveryFee": 2000.0,
+      "items": [
+        {
+          "name": "Trousers",
+          "unitPrice": 1350.0,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "FF-11135",
+      "serviceType": "Wash & Fold",
+      "status": "Ready",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-10",
+      "discountPercent": 10,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Duvet",
+          "unitPrice": 3500.0,
+          "quantity": 4
+        },
+        {
+          "name": "Jeans",
+          "unitPrice": 1100.0,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "FF-11136",
+      "serviceType": "Dry Clean",
+      "status": "Ready",
+      "zone": "Zone B",
+      "pickupDate": "2026-11-15",
+      "discountPercent": 10,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Native wear",
+          "unitPrice": 1750.0,
+          "quantity": 3
+        },
+        {
+          "name": "Agbada (3-piece)",
+          "unitPrice": 6000.0,
+          "quantity": 4
+        },
+        {
+          "name": "Gown",
+          "unitPrice": 2000.0,
+          "quantity": 4
+        },
+        {
+          "name": "Suit (2-piece)",
+          "unitPrice": 4500.0,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "FF-11137",
+      "serviceType": "Iron Only",
+      "status": "Delivered",
+      "zone": "Zone C",
+      "pickupDate": "2026-11-13",
+      "discountPercent": 15,
+      "deliveryFee": 2000.0,
+      "items": [
+        {
+          "name": "Native wear",
+          "unitPrice": 650.0,
+          "quantity": 2
+        },
+        {
+          "name": "Shirt",
+          "unitPrice": 450.0,
+          "quantity": 4
+        },
+        {
+          "name": "Trousers",
+          "unitPrice": 500.0,
+          "quantity": 6
+        }
+      ]
+    },
+    {
+      "id": "FF-11138",
+      "serviceType": "Dry Clean",
+      "status": "Delivered",
+      "zone": "Zone B",
+      "pickupDate": "2026-11-03",
+      "discountPercent": 0,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Native wear",
+          "unitPrice": 1750.0,
+          "quantity": 3
+        },
+        {
+          "name": "Gown",
+          "unitPrice": 2000.0,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "FF-11139",
+      "serviceType": "Dry Clean",
+      "status": "Ready",
+      "zone": "Zone A",
+      "pickupDate": "2026-11-08",
+      "discountPercent": 0,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Suit (2-piece)",
+          "unitPrice": 4500.0,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "FF-11140",
+      "serviceType": "Dry Clean",
+      "status": "Ready",
+      "zone": "Zone B",
+      "pickupDate": "2026-11-09",
+      "discountPercent": 15,
+      "deliveryFee": 2000.0,
+      "items": [
+        {
+          "name": "Suit (2-piece)",
+          "unitPrice": 4500.0,
+          "quantity": 1
+        },
+        {
+          "name": "Blazer",
+          "unitPrice": 2750.0,
+          "quantity": 5
+        },
+        {
+          "name": "Agbada (3-piece)",
+          "unitPrice": 6000.0,
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "FF-11141",
+      "serviceType": "Wash & Fold",
+      "status": "Delivered",
+      "zone": "Zone C",
+      "pickupDate": "2026-11-05",
+      "discountPercent": 0,
+      "deliveryFee": 2000.0,
+      "items": [
+        {
+          "name": "Trousers",
+          "unitPrice": 1200.0,
+          "quantity": 3
+        },
+        {
+          "name": "Pillowcase",
+          "unitPrice": 300.0,
+          "quantity": 2
+        },
+        {
+          "name": "Towel",
+          "unitPrice": 700.0,
+          "quantity": 1
+        },
+        {
+          "name": "Jeans",
+          "unitPrice": 1100.0,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "FF-11142",
+      "serviceType": "Dry Clean",
+      "status": "Ready",
+      "zone": "Zone A",
+      "pickupDate": "2026-11-21",
+      "discountPercent": 0,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Agbada (3-piece)",
+          "unitPrice": 6000.0,
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "FF-11143",
+      "serviceType": "Iron Only",
+      "status": "Picked up",
+      "zone": "Zone C",
+      "pickupDate": "2026-11-14",
+      "discountPercent": 12.5,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Gown",
+          "unitPrice": 750.0,
+          "quantity": 1
+        },
+        {
+          "name": "Shirt",
+          "unitPrice": 450.0,
+          "quantity": 1
+        },
+        {
+          "name": "Native wear",
+          "unitPrice": 650.0,
+          "quantity": 5
+        }
+      ]
+    },
+    {
+      "id": "FF-11144",
+      "serviceType": "Wash & Fold",
+      "status": "Picked up",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-05",
+      "discountPercent": 0,
+      "deliveryFee": 0.0,
+      "items": [
+        {
+          "name": "Duvet",
+          "unitPrice": 3500.0,
+          "quantity": 5
+        },
+        {
+          "name": "Trousers",
+          "unitPrice": 1200.0,
+          "quantity": 5
+        },
+        {
+          "name": "Pillowcase",
+          "unitPrice": 300.0,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "FF-11145",
+      "serviceType": "Iron Only",
+      "status": "Ready",
+      "zone": "Zone C",
+      "pickupDate": "2026-11-16",
+      "discountPercent": 0,
+      "deliveryFee": 0.0,
+      "items": [
+        {
+          "name": "Gown",
+          "unitPrice": 750.0,
+          "quantity": 5
+        },
+        {
+          "name": "Native wear",
+          "unitPrice": 650.0,
+          "quantity": 3
+        },
+        {
+          "name": "Trousers",
+          "unitPrice": 500.0,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "FF-11146",
+      "serviceType": "Dry Clean",
+      "status": "Washing",
+      "zone": "Zone B",
+      "pickupDate": "2026-11-11",
+      "discountPercent": 5,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Gown",
+          "unitPrice": 2000.0,
+          "quantity": 3
+        },
+        {
+          "name": "Blazer",
+          "unitPrice": 2750.0,
+          "quantity": 6
+        },
+        {
+          "name": "Suit (2-piece)",
+          "unitPrice": 4500.0,
+          "quantity": 1
+        },
+        {
+          "name": "Agbada (3-piece)",
+          "unitPrice": 6000.0,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "FF-11147",
+      "serviceType": "Wash & Fold",
+      "status": "Delivered",
+      "zone": "Zone A",
+      "pickupDate": "2026-11-26",
+      "discountPercent": 10,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Towel",
+          "unitPrice": 700.0,
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "FF-11148",
+      "serviceType": "Wash & Fold",
+      "status": "Picked up",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-13",
+      "discountPercent": 0,
+      "deliveryFee": 0.0,
+      "items": [
+        {
+          "name": "Jeans",
+          "unitPrice": 1100.0,
+          "quantity": 4
+        },
+        {
+          "name": "Pillowcase",
+          "unitPrice": 300.0,
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "FF-11149",
+      "serviceType": "Iron Only",
+      "status": "Washing",
+      "zone": "Zone B",
+      "pickupDate": "2026-11-18",
+      "discountPercent": 12.5,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Shirt",
+          "unitPrice": 450.0,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "FF-11150",
+      "serviceType": "Iron Only",
+      "status": "Ready",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-25",
+      "discountPercent": 12.5,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Shirt",
+          "unitPrice": 450.0,
+          "quantity": 5
+        }
+      ]
+    },
+    {
+      "id": "FF-11151",
+      "serviceType": "Wash & Fold",
+      "status": "Delivered",
+      "zone": "Zone A",
+      "pickupDate": "2026-11-02",
+      "discountPercent": 0,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Towel",
+          "unitPrice": 700.0,
+          "quantity": 6
+        },
+        {
+          "name": "Shirt",
+          "unitPrice": 800.0,
+          "quantity": 1
+        },
+        {
+          "name": "Duvet",
+          "unitPrice": 3500.0,
+          "quantity": 2
+        },
+        {
+          "name": "Jeans",
+          "unitPrice": 1100.0,
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "FF-11152",
+      "serviceType": "Dry Clean",
+      "status": "Ready",
+      "zone": "Zone A",
+      "pickupDate": "2026-11-04",
+      "discountPercent": 12.5,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Gown",
+          "unitPrice": 2000.0,
+          "quantity": 5
+        },
+        {
+          "name": "Agbada (3-piece)",
+          "unitPrice": 6000.0,
+          "quantity": 6
+        },
+        {
+          "name": "Native wear",
+          "unitPrice": 1750.0,
+          "quantity": 5
+        }
+      ]
+    },
+    {
+      "id": "FF-11153",
+      "serviceType": "Iron Only",
+      "status": "Ready",
+      "zone": "Zone A",
+      "pickupDate": "2026-11-26",
+      "discountPercent": 15,
+      "deliveryFee": 2000.0,
+      "items": [
+        {
+          "name": "Native wear",
+          "unitPrice": 650.0,
+          "quantity": 5
+        },
+        {
+          "name": "Shirt",
+          "unitPrice": 450.0,
+          "quantity": 6
+        },
+        {
+          "name": "Trousers",
+          "unitPrice": 500.0,
+          "quantity": 5
+        }
+      ]
+    },
+    {
+      "id": "FF-11154",
+      "serviceType": "Iron Only",
+      "status": "Ready",
+      "zone": "Zone B",
+      "pickupDate": "2026-11-15",
+      "discountPercent": 10,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Gown",
+          "unitPrice": 750.0,
+          "quantity": 6
+        },
+        {
+          "name": "Shirt",
+          "unitPrice": 450.0,
+          "quantity": 5
+        }
+      ]
+    },
+    {
+      "id": "FF-11155",
+      "serviceType": "Wash & Fold",
+      "status": "Ready",
+      "zone": "Zone A",
+      "pickupDate": "2026-11-22",
+      "discountPercent": 12.5,
+      "deliveryFee": 2000.0,
+      "items": [
+        {
+          "name": "Towel",
+          "unitPrice": 700.0,
+          "quantity": 2
+        },
+        {
+          "name": "Trousers",
+          "unitPrice": 1200.0,
+          "quantity": 4
+        },
+        {
+          "name": "Duvet",
+          "unitPrice": 3500.0,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "FF-11156",
+      "serviceType": "Dry Clean",
+      "status": "Picked up",
+      "zone": "Zone B",
+      "pickupDate": "2026-11-28",
+      "discountPercent": 0,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Blazer",
+          "unitPrice": 2750.0,
+          "quantity": 2
+        },
+        {
+          "name": "Gown",
+          "unitPrice": 2000.0,
+          "quantity": 4
+        },
+        {
+          "name": "Agbada (3-piece)",
+          "unitPrice": 6000.0,
+          "quantity": 6
+        },
+        {
+          "name": "Suit (2-piece)",
+          "unitPrice": 4500.0,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "FF-11157",
+      "serviceType": "Dry Clean",
+      "status": "Picked up",
+      "zone": "Zone A",
+      "pickupDate": "2026-11-08",
+      "discountPercent": 0,
+      "deliveryFee": 0.0,
+      "items": [
+        {
+          "name": "Blazer",
+          "unitPrice": 2750.0,
+          "quantity": 4
+        },
+        {
+          "name": "Agbada (3-piece)",
+          "unitPrice": 6000.0,
+          "quantity": 6
+        },
+        {
+          "name": "Native wear",
+          "unitPrice": 1750.0,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "FF-11158",
+      "serviceType": "Wash & Fold",
+      "status": "Picked up",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-20",
+      "discountPercent": 10,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Pillowcase",
+          "unitPrice": 300.0,
+          "quantity": 3
+        },
+        {
+          "name": "Towel",
+          "unitPrice": 700.0,
+          "quantity": 4
+        },
+        {
+          "name": "Shirt",
+          "unitPrice": 800.0,
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "FF-11159",
+      "serviceType": "Dry Clean",
+      "status": "Washing",
+      "zone": "Zone C",
+      "pickupDate": "2026-11-03",
+      "discountPercent": 0,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Agbada (3-piece)",
+          "unitPrice": 6000.0,
+          "quantity": 1
+        },
+        {
+          "name": "Gown",
+          "unitPrice": 2000.0,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "FF-11160",
+      "serviceType": "Dry Clean",
+      "status": "Ready",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-12",
+      "discountPercent": 0,
+      "deliveryFee": 2000.0,
+      "items": [
+        {
+          "name": "Blazer",
+          "unitPrice": 2750.0,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "FF-11161",
+      "serviceType": "Iron Only",
+      "status": "Washing",
+      "zone": "Zone C",
+      "pickupDate": "2026-11-26",
+      "discountPercent": 0,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Native wear",
+          "unitPrice": 650.0,
+          "quantity": 5
+        }
+      ]
+    },
+    {
+      "id": "FF-11162",
+      "serviceType": "Dry Clean",
+      "status": "Picked up",
+      "zone": "Zone B",
+      "pickupDate": "2026-11-10",
+      "discountPercent": 15,
+      "deliveryFee": 1000.0,
+      "items": [
+        {
+          "name": "Native wear",
+          "unitPrice": 1750.0,
+          "quantity": 6
+        },
+        {
+          "name": "Agbada (3-piece)",
+          "unitPrice": 6000.0,
+          "quantity": 3
+        },
+        {
+          "name": "Blazer",
+          "unitPrice": 2750.0,
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "FF-11163",
+      "serviceType": "Iron Only",
+      "status": "Ready",
+      "zone": "Zone B",
+      "pickupDate": "2026-11-18",
+      "discountPercent": 10,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Native wear",
+          "unitPrice": 650.0,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "FF-11164",
+      "serviceType": "Iron Only",
+      "status": "Delivered",
+      "zone": "Zone B",
+      "pickupDate": "2026-11-12",
+      "discountPercent": 12.5,
+      "deliveryFee": 1000.0,
+      "items": [
+        {
+          "name": "Trousers",
+          "unitPrice": 500.0,
+          "quantity": 5
+        },
+        {
+          "name": "Shirt",
+          "unitPrice": 450.0,
+          "quantity": 4
+        },
+        {
+          "name": "Native wear",
+          "unitPrice": 650.0,
+          "quantity": 5
+        }
+      ]
+    },
+    {
+      "id": "FF-11165",
+      "serviceType": "Wash & Fold",
+      "status": "Washing",
+      "zone": "Zone A",
+      "pickupDate": "2026-11-14",
+      "discountPercent": 5,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Shirt",
+          "unitPrice": 800.0,
+          "quantity": 1
+        },
+        {
+          "name": "Pillowcase",
+          "unitPrice": 300.0,
+          "quantity": 6
+        }
+      ]
+    },
+    {
+      "id": "FF-11166",
+      "serviceType": "Wash & Iron",
+      "status": "Washing",
+      "zone": "Zone B",
+      "pickupDate": "2026-11-24",
+      "discountPercent": 0,
+      "deliveryFee": 0.0,
+      "items": [
+        {
+          "name": "Trousers",
+          "unitPrice": 1350.0,
+          "quantity": 4
+        },
+        {
+          "name": "Native wear",
+          "unitPrice": 1850.0,
+          "quantity": 2
+        },
+        {
+          "name": "Shirt",
+          "unitPrice": 1000.0,
+          "quantity": 6
+        }
+      ]
+    },
+    {
+      "id": "FF-11167",
+      "serviceType": "Iron Only",
+      "status": "Picked up",
+      "zone": "Zone C",
+      "pickupDate": "2026-11-02",
+      "discountPercent": 0,
+      "deliveryFee": 0.0,
+      "items": [
+        {
+          "name": "Shirt",
+          "unitPrice": 450.0,
+          "quantity": 1
+        },
+        {
+          "name": "Trousers",
+          "unitPrice": 500.0,
+          "quantity": 2
+        },
+        {
+          "name": "Native wear",
+          "unitPrice": 650.0,
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "FF-11168",
+      "serviceType": "Iron Only",
+      "status": "Ready",
+      "zone": "Zone B",
+      "pickupDate": "2026-11-16",
+      "discountPercent": 12.5,
+      "deliveryFee": 0.0,
+      "items": [
+        {
+          "name": "Trousers",
+          "unitPrice": 500.0,
+          "quantity": 1
+        },
+        {
+          "name": "Shirt",
+          "unitPrice": 450.0,
+          "quantity": 2
+        },
+        {
+          "name": "Gown",
+          "unitPrice": 750.0,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "FF-11169",
+      "serviceType": "Wash & Fold",
+      "status": "Washing",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-02",
+      "discountPercent": 0,
+      "deliveryFee": 1000.0,
+      "items": [
+        {
+          "name": "Bedsheet",
+          "unitPrice": 1500.0,
+          "quantity": 1
+        },
+        {
+          "name": "Pillowcase",
+          "unitPrice": 300.0,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "FF-11170",
+      "serviceType": "Dry Clean",
+      "status": "Ready",
+      "zone": "Zone C",
+      "pickupDate": "2026-11-23",
+      "discountPercent": 10,
+      "deliveryFee": 0.0,
+      "items": [
+        {
+          "name": "Blazer",
+          "unitPrice": 2750.0,
+          "quantity": 1
+        },
+        {
+          "name": "Agbada (3-piece)",
+          "unitPrice": 6000.0,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "FF-11171",
+      "serviceType": "Dry Clean",
+      "status": "Picked up",
+      "zone": "Zone A",
+      "pickupDate": "2026-11-03",
+      "discountPercent": 0,
+      "deliveryFee": 2000.0,
+      "items": [
+        {
+          "name": "Native wear",
+          "unitPrice": 1750.0,
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "FF-11172",
+      "serviceType": "Iron Only",
+      "status": "Picked up",
+      "zone": "Zone B",
+      "pickupDate": "2026-11-16",
+      "discountPercent": 0,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Gown",
+          "unitPrice": 750.0,
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "FF-11173",
+      "serviceType": "Dry Clean",
+      "status": "Ready",
+      "zone": "Zone C",
+      "pickupDate": "2026-11-18",
+      "discountPercent": 0,
+      "deliveryFee": 1000.0,
+      "items": [
+        {
+          "name": "Native wear",
+          "unitPrice": 1750.0,
+          "quantity": 6
+        },
+        {
+          "name": "Agbada (3-piece)",
+          "unitPrice": 6000.0,
+          "quantity": 6
+        },
+        {
+          "name": "Blazer",
+          "unitPrice": 2750.0,
+          "quantity": 6
+        }
+      ]
+    },
+    {
+      "id": "FF-11174",
+      "serviceType": "Dry Clean",
+      "status": "Washing",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-19",
+      "discountPercent": 5,
+      "deliveryFee": 1000.0,
+      "items": [
+        {
+          "name": "Gown",
+          "unitPrice": 2000.0,
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "FF-11175",
+      "serviceType": "Wash & Iron",
+      "status": "Ready",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-06",
+      "discountPercent": 10,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Gown",
+          "unitPrice": 2250.0,
+          "quantity": 3
+        },
+        {
+          "name": "Shirt",
+          "unitPrice": 1000.0,
+          "quantity": 2
+        },
+        {
+          "name": "Trousers",
+          "unitPrice": 1350.0,
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "FF-11176",
+      "serviceType": "Dry Clean",
+      "status": "Ready",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-19",
+      "discountPercent": 0,
+      "deliveryFee": 2000.0,
+      "items": [
+        {
+          "name": "Blazer",
+          "unitPrice": 2750.0,
+          "quantity": 1
+        },
+        {
+          "name": "Agbada (3-piece)",
+          "unitPrice": 6000.0,
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "FF-11177",
+      "serviceType": "Iron Only",
+      "status": "Ready",
+      "zone": "Zone C",
+      "pickupDate": "2026-11-28",
+      "discountPercent": 10,
+      "deliveryFee": 2000.0,
+      "items": [
+        {
+          "name": "Gown",
+          "unitPrice": 750.0,
+          "quantity": 2
+        },
+        {
+          "name": "Native wear",
+          "unitPrice": 650.0,
+          "quantity": 1
+        },
+        {
+          "name": "Shirt",
+          "unitPrice": 450.0,
+          "quantity": 1
+        },
+        {
+          "name": "Trousers",
+          "unitPrice": 500.0,
+          "quantity": 5
+        }
+      ]
+    },
+    {
+      "id": "FF-11178",
+      "serviceType": "Wash & Fold",
+      "status": "Washing",
+      "zone": "Zone C",
+      "pickupDate": "2026-11-19",
+      "discountPercent": 5,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Trousers",
+          "unitPrice": 1200.0,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "FF-11179",
+      "serviceType": "Iron Only",
+      "status": "Washing",
+      "zone": "Zone A",
+      "pickupDate": "2026-11-26",
+      "discountPercent": 5,
+      "deliveryFee": 1000.0,
+      "items": [
+        {
+          "name": "Native wear",
+          "unitPrice": 650.0,
+          "quantity": 4
+        },
+        {
+          "name": "Gown",
+          "unitPrice": 750.0,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "FF-11180",
+      "serviceType": "Iron Only",
+      "status": "Delivered",
+      "zone": "Zone C",
+      "pickupDate": "2026-11-18",
+      "discountPercent": 10,
+      "deliveryFee": 1000.0,
+      "items": [
+        {
+          "name": "Gown",
+          "unitPrice": 750.0,
+          "quantity": 2
+        },
+        {
+          "name": "Trousers",
+          "unitPrice": 500.0,
+          "quantity": 5
+        },
+        {
+          "name": "Shirt",
+          "unitPrice": 450.0,
+          "quantity": 1
+        },
+        {
+          "name": "Native wear",
+          "unitPrice": 650.0,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "FF-11181",
+      "serviceType": "Iron Only",
+      "status": "Washing",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-26",
+      "discountPercent": 0,
+      "deliveryFee": 1000.0,
+      "items": [
+        {
+          "name": "Trousers",
+          "unitPrice": 500.0,
+          "quantity": 5
+        },
+        {
+          "name": "Shirt",
+          "unitPrice": 450.0,
+          "quantity": 6
+        },
+        {
+          "name": "Gown",
+          "unitPrice": 750.0,
+          "quantity": 1
+        },
+        {
+          "name": "Native wear",
+          "unitPrice": 650.0,
+          "quantity": 5
+        }
+      ]
+    },
+    {
+      "id": "FF-11182",
+      "serviceType": "Iron Only",
+      "status": "Delivered",
+      "zone": "Zone A",
+      "pickupDate": "2026-11-13",
+      "discountPercent": 0,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Gown",
+          "unitPrice": 750.0,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "FF-11183",
+      "serviceType": "Wash & Iron",
+      "status": "Ready",
+      "zone": "Zone C",
+      "pickupDate": "2026-11-13",
+      "discountPercent": 10,
+      "deliveryFee": 0.0,
+      "items": [
+        {
+          "name": "Trousers",
+          "unitPrice": 1350.0,
+          "quantity": 5
+        },
+        {
+          "name": "Gown",
+          "unitPrice": 2250.0,
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "FF-11184",
+      "serviceType": "Iron Only",
+      "status": "Washing",
+      "zone": "Zone C",
+      "pickupDate": "2026-11-21",
+      "discountPercent": 10,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Gown",
+          "unitPrice": 750.0,
+          "quantity": 4
+        },
+        {
+          "name": "Trousers",
+          "unitPrice": 500.0,
+          "quantity": 2
+        },
+        {
+          "name": "Shirt",
+          "unitPrice": 450.0,
+          "quantity": 1
+        },
+        {
+          "name": "Native wear",
+          "unitPrice": 650.0,
+          "quantity": 5
+        }
+      ]
+    },
+    {
+      "id": "FF-11185",
+      "serviceType": "Iron Only",
+      "status": "Picked up",
+      "zone": "Zone B",
+      "pickupDate": "2026-11-07",
+      "discountPercent": 10,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Trousers",
+          "unitPrice": 500.0,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "FF-11186",
+      "serviceType": "Wash & Fold",
+      "status": "Washing",
+      "zone": "Zone A",
+      "pickupDate": "2026-11-11",
+      "discountPercent": 10,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Towel",
+          "unitPrice": 700.0,
+          "quantity": 6
+        },
+        {
+          "name": "Duvet",
+          "unitPrice": 3500.0,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "FF-11187",
+      "serviceType": "Wash & Iron",
+      "status": "Delivered",
+      "zone": "Zone A",
+      "pickupDate": "2026-11-28",
+      "discountPercent": 0,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Gown",
+          "unitPrice": 2250.0,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "FF-11188",
+      "serviceType": "Iron Only",
+      "status": "Washing",
+      "zone": "Zone C",
+      "pickupDate": "2026-11-25",
+      "discountPercent": 0,
+      "deliveryFee": 1000.0,
+      "items": [
+        {
+          "name": "Shirt",
+          "unitPrice": 450.0,
+          "quantity": 1
+        },
+        {
+          "name": "Native wear",
+          "unitPrice": 650.0,
+          "quantity": 6
+        }
+      ]
+    },
+    {
+      "id": "FF-11189",
+      "serviceType": "Iron Only",
+      "status": "Delivered",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-26",
+      "discountPercent": 10,
+      "deliveryFee": 0.0,
+      "items": [
+        {
+          "name": "Gown",
+          "unitPrice": 750.0,
+          "quantity": 6
+        },
+        {
+          "name": "Native wear",
+          "unitPrice": 650.0,
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "FF-11190",
+      "serviceType": "Dry Clean",
+      "status": "Picked up",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-02",
+      "discountPercent": 15,
+      "deliveryFee": 0.0,
+      "items": [
+        {
+          "name": "Gown",
+          "unitPrice": 2000.0,
+          "quantity": 3
+        },
+        {
+          "name": "Blazer",
+          "unitPrice": 2750.0,
+          "quantity": 1
+        },
+        {
+          "name": "Suit (2-piece)",
+          "unitPrice": 4500.0,
+          "quantity": 3
+        },
+        {
+          "name": "Agbada (3-piece)",
+          "unitPrice": 6000.0,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "FF-11191",
+      "serviceType": "Wash & Iron",
+      "status": "Washing",
+      "zone": "Zone B",
+      "pickupDate": "2026-11-05",
+      "discountPercent": 5,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Gown",
+          "unitPrice": 2250.0,
+          "quantity": 5
+        },
+        {
+          "name": "Shirt",
+          "unitPrice": 1000.0,
+          "quantity": 4
+        },
+        {
+          "name": "Trousers",
+          "unitPrice": 1350.0,
+          "quantity": 1
+        },
+        {
+          "name": "Native wear",
+          "unitPrice": 1850.0,
+          "quantity": 5
+        }
+      ]
+    },
+    {
+      "id": "FF-11192",
+      "serviceType": "Dry Clean",
+      "status": "Picked up",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-03",
+      "discountPercent": 10,
+      "deliveryFee": 2000.0,
+      "items": [
+        {
+          "name": "Gown",
+          "unitPrice": 2000.0,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "FF-11193",
+      "serviceType": "Iron Only",
+      "status": "Ready",
+      "zone": "Zone B",
+      "pickupDate": "2026-11-13",
+      "discountPercent": 10,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Shirt",
+          "unitPrice": 450.0,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "FF-11194",
+      "serviceType": "Dry Clean",
+      "status": "Delivered",
+      "zone": "Zone C",
+      "pickupDate": "2026-11-11",
+      "discountPercent": 0,
+      "deliveryFee": 1000.0,
+      "items": [
+        {
+          "name": "Native wear",
+          "unitPrice": 1750.0,
+          "quantity": 2
+        },
+        {
+          "name": "Suit (2-piece)",
+          "unitPrice": 4500.0,
+          "quantity": 5
+        }
+      ]
+    },
+    {
+      "id": "FF-11195",
+      "serviceType": "Iron Only",
+      "status": "Picked up",
+      "zone": "Zone B",
+      "pickupDate": "2026-11-17",
+      "discountPercent": 5,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Trousers",
+          "unitPrice": 500.0,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "FF-11196",
+      "serviceType": "Wash & Fold",
+      "status": "Washing",
+      "zone": "Zone B",
+      "pickupDate": "2026-11-08",
+      "discountPercent": 0,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Bedsheet",
+          "unitPrice": 1500.0,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "FF-11197",
+      "serviceType": "Iron Only",
+      "status": "Picked up",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-12",
+      "discountPercent": 0,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Native wear",
+          "unitPrice": 650.0,
+          "quantity": 2
+        },
+        {
+          "name": "Shirt",
+          "unitPrice": 450.0,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "FF-11198",
+      "serviceType": "Iron Only",
+      "status": "Picked up",
+      "zone": "Zone B",
+      "pickupDate": "2026-11-09",
+      "discountPercent": 0,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Shirt",
+          "unitPrice": 450.0,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "FF-11199",
+      "serviceType": "Wash & Iron",
+      "status": "Ready",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-18",
+      "discountPercent": 0,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Gown",
+          "unitPrice": 2250.0,
+          "quantity": 5
+        },
+        {
+          "name": "Native wear",
+          "unitPrice": 1850.0,
+          "quantity": 5
+        }
+      ]
+    },
+    {
+      "id": "FF-11200",
+      "serviceType": "Wash & Iron",
+      "status": "Ready",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-05",
+      "discountPercent": 10,
+      "deliveryFee": 2000.0,
+      "items": [
+        {
+          "name": "Native wear",
+          "unitPrice": 1850.0,
+          "quantity": 5
+        },
+        {
+          "name": "Gown",
+          "unitPrice": 2250.0,
+          "quantity": 3
+        },
+        {
+          "name": "Shirt",
+          "unitPrice": 1000.0,
+          "quantity": 4
+        },
+        {
+          "name": "Trousers",
+          "unitPrice": 1350.0,
+          "quantity": 6
+        }
+      ]
+    },
+    {
+      "id": "FF-11201",
+      "serviceType": "Iron Only",
+      "status": "Delivered",
+      "zone": "Zone C",
+      "pickupDate": "2026-11-26",
+      "discountPercent": 12.5,
+      "deliveryFee": 1000.0,
+      "items": [
+        {
+          "name": "Native wear",
+          "unitPrice": 650.0,
+          "quantity": 3
+        },
+        {
+          "name": "Shirt",
+          "unitPrice": 450.0,
+          "quantity": 5
+        },
+        {
+          "name": "Trousers",
+          "unitPrice": 500.0,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "FF-11202",
+      "serviceType": "Wash & Fold",
+      "status": "Ready",
+      "zone": "Zone A",
+      "pickupDate": "2026-11-22",
+      "discountPercent": 12.5,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Trousers",
+          "unitPrice": 1200.0,
+          "quantity": 3
+        },
+        {
+          "name": "Pillowcase",
+          "unitPrice": 300.0,
+          "quantity": 2
+        },
+        {
+          "name": "Shirt",
+          "unitPrice": 800.0,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "FF-11203",
+      "serviceType": "Wash & Iron",
+      "status": "Delivered",
+      "zone": "Zone C",
+      "pickupDate": "2026-11-16",
+      "discountPercent": 0,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Shirt",
+          "unitPrice": 1000.0,
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "FF-11204",
+      "serviceType": "Wash & Iron",
+      "status": "Delivered",
+      "zone": "Zone B",
+      "pickupDate": "2026-11-28",
+      "discountPercent": 0,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Shirt",
+          "unitPrice": 1000.0,
+          "quantity": 2
+        },
+        {
+          "name": "Native wear",
+          "unitPrice": 1850.0,
+          "quantity": 5
+        },
+        {
+          "name": "Trousers",
+          "unitPrice": 1350.0,
+          "quantity": 6
+        }
+      ]
+    },
+    {
+      "id": "FF-11205",
+      "serviceType": "Dry Clean",
+      "status": "Ready",
+      "zone": "Zone C",
+      "pickupDate": "2026-11-27",
+      "discountPercent": 0,
+      "deliveryFee": 0.0,
+      "items": [
+        {
+          "name": "Agbada (3-piece)",
+          "unitPrice": 6000.0,
+          "quantity": 2
+        },
+        {
+          "name": "Suit (2-piece)",
+          "unitPrice": 4500.0,
+          "quantity": 5
+        },
+        {
+          "name": "Gown",
+          "unitPrice": 2000.0,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "FF-11206",
+      "serviceType": "Wash & Fold",
+      "status": "Picked up",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-10",
+      "discountPercent": 5,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Jeans",
+          "unitPrice": 1100.0,
+          "quantity": 3
+        },
+        {
+          "name": "Pillowcase",
+          "unitPrice": 300.0,
+          "quantity": 1
+        },
+        {
+          "name": "Towel",
+          "unitPrice": 700.0,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "FF-11207",
+      "serviceType": "Wash & Iron",
+      "status": "Ready",
+      "zone": "Zone A",
+      "pickupDate": "2026-11-08",
+      "discountPercent": 0,
+      "deliveryFee": 0.0,
+      "items": [
+        {
+          "name": "Native wear",
+          "unitPrice": 1850.0,
+          "quantity": 3
+        },
+        {
+          "name": "Shirt",
+          "unitPrice": 1000.0,
+          "quantity": 1
+        },
+        {
+          "name": "Gown",
+          "unitPrice": 2250.0,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "FF-11208",
+      "serviceType": "Wash & Iron",
+      "status": "Delivered",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-03",
+      "discountPercent": 12.5,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Gown",
+          "unitPrice": 2250.0,
+          "quantity": 1
+        },
+        {
+          "name": "Native wear",
+          "unitPrice": 1850.0,
+          "quantity": 3
+        },
+        {
+          "name": "Trousers",
+          "unitPrice": 1350.0,
+          "quantity": 5
+        },
+        {
+          "name": "Shirt",
+          "unitPrice": 1000.0,
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "FF-11209",
+      "serviceType": "Wash & Iron",
+      "status": "Picked up",
+      "zone": "Zone B",
+      "pickupDate": "2026-11-04",
+      "discountPercent": 12.5,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Native wear",
+          "unitPrice": 1850.0,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "FF-11210",
+      "serviceType": "Dry Clean",
+      "status": "Picked up",
+      "zone": "Zone B",
+      "pickupDate": "2026-11-28",
+      "discountPercent": 12.5,
+      "deliveryFee": 0.0,
+      "items": [
+        {
+          "name": "Suit (2-piece)",
+          "unitPrice": 4500.0,
+          "quantity": 3
+        },
+        {
+          "name": "Blazer",
+          "unitPrice": 2750.0,
+          "quantity": 5
+        }
+      ]
+    },
+    {
+      "id": "FF-11211",
+      "serviceType": "Dry Clean",
+      "status": "Delivered",
+      "zone": "Zone A",
+      "pickupDate": "2026-11-01",
+      "discountPercent": 10,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Native wear",
+          "unitPrice": 1750.0,
+          "quantity": 1
+        },
+        {
+          "name": "Agbada (3-piece)",
+          "unitPrice": 6000.0,
+          "quantity": 6
+        },
+        {
+          "name": "Gown",
+          "unitPrice": 2000.0,
+          "quantity": 5
+        },
+        {
+          "name": "Suit (2-piece)",
+          "unitPrice": 4500.0,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "FF-11212",
+      "serviceType": "Dry Clean",
+      "status": "Washing",
+      "zone": "Zone A",
+      "pickupDate": "2026-11-10",
+      "discountPercent": 0,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Agbada (3-piece)",
+          "unitPrice": 6000.0,
+          "quantity": 4
+        },
+        {
+          "name": "Blazer",
+          "unitPrice": 2750.0,
+          "quantity": 2
+        },
+        {
+          "name": "Gown",
+          "unitPrice": 2000.0,
+          "quantity": 4
+        },
+        {
+          "name": "Native wear",
+          "unitPrice": 1750.0,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "FF-11213",
+      "serviceType": "Wash & Iron",
+      "status": "Ready",
+      "zone": "Zone A",
+      "pickupDate": "2026-11-13",
+      "discountPercent": 5,
+      "deliveryFee": 2000.0,
+      "items": [
+        {
+          "name": "Trousers",
+          "unitPrice": 1350.0,
+          "quantity": 6
+        }
+      ]
+    },
+    {
+      "id": "FF-11214",
+      "serviceType": "Wash & Iron",
+      "status": "Delivered",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-10",
+      "discountPercent": 0,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Trousers",
+          "unitPrice": 1350.0,
+          "quantity": 3
+        },
+        {
+          "name": "Native wear",
+          "unitPrice": 1850.0,
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "FF-11215",
+      "serviceType": "Dry Clean",
+      "status": "Ready",
+      "zone": "Zone C",
+      "pickupDate": "2026-11-11",
+      "discountPercent": 0,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Agbada (3-piece)",
+          "unitPrice": 6000.0,
+          "quantity": 2
+        },
+        {
+          "name": "Blazer",
+          "unitPrice": 2750.0,
+          "quantity": 5
+        }
+      ]
+    },
+    {
+      "id": "FF-11216",
+      "serviceType": "Wash & Fold",
+      "status": "Delivered",
+      "zone": "Zone B",
+      "pickupDate": "2026-11-22",
+      "discountPercent": 0,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Pillowcase",
+          "unitPrice": 300.0,
+          "quantity": 1
+        },
+        {
+          "name": "Shirt",
+          "unitPrice": 800.0,
+          "quantity": 5
+        }
+      ]
+    },
+    {
+      "id": "FF-11217",
+      "serviceType": "Dry Clean",
+      "status": "Washing",
+      "zone": "Zone A",
+      "pickupDate": "2026-11-24",
+      "discountPercent": 0,
+      "deliveryFee": 0.0,
+      "items": [
+        {
+          "name": "Blazer",
+          "unitPrice": 2750.0,
+          "quantity": 5
+        },
+        {
+          "name": "Suit (2-piece)",
+          "unitPrice": 4500.0,
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "FF-11218",
+      "serviceType": "Wash & Iron",
+      "status": "Ready",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-16",
+      "discountPercent": 15,
+      "deliveryFee": 2000.0,
+      "items": [
+        {
+          "name": "Gown",
+          "unitPrice": 2250.0,
+          "quantity": 6
+        },
+        {
+          "name": "Shirt",
+          "unitPrice": 1000.0,
+          "quantity": 3
+        },
+        {
+          "name": "Native wear",
+          "unitPrice": 1850.0,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "FF-11219",
+      "serviceType": "Wash & Iron",
+      "status": "Ready",
+      "zone": "Zone C",
+      "pickupDate": "2026-11-06",
+      "discountPercent": 12.5,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Shirt",
+          "unitPrice": 1000.0,
+          "quantity": 1
+        },
+        {
+          "name": "Trousers",
+          "unitPrice": 1350.0,
+          "quantity": 3
+        },
+        {
+          "name": "Native wear",
+          "unitPrice": 1850.0,
+          "quantity": 5
+        },
+        {
+          "name": "Gown",
+          "unitPrice": 2250.0,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "FF-11220",
+      "serviceType": "Wash & Iron",
+      "status": "Delivered",
+      "zone": "Zone C",
+      "pickupDate": "2026-11-15",
+      "discountPercent": 0,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Native wear",
+          "unitPrice": 1850.0,
+          "quantity": 2
+        },
+        {
+          "name": "Shirt",
+          "unitPrice": 1000.0,
+          "quantity": 6
+        },
+        {
+          "name": "Gown",
+          "unitPrice": 2250.0,
+          "quantity": 3
+        },
+        {
+          "name": "Trousers",
+          "unitPrice": 1350.0,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "FF-11221",
+      "serviceType": "Dry Clean",
+      "status": "Delivered",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-01",
+      "discountPercent": 0,
+      "deliveryFee": 2000.0,
+      "items": [
+        {
+          "name": "Native wear",
+          "unitPrice": 1750.0,
+          "quantity": 2
+        },
+        {
+          "name": "Blazer",
+          "unitPrice": 2750.0,
+          "quantity": 2
+        },
+        {
+          "name": "Gown",
+          "unitPrice": 2000.0,
+          "quantity": 3
+        },
+        {
+          "name": "Suit (2-piece)",
+          "unitPrice": 4500.0,
+          "quantity": 6
+        }
+      ]
+    },
+    {
+      "id": "FF-11222",
+      "serviceType": "Iron Only",
+      "status": "Washing",
+      "zone": "Zone A",
+      "pickupDate": "2026-11-08",
+      "discountPercent": 0,
+      "deliveryFee": 2000.0,
+      "items": [
+        {
+          "name": "Native wear",
+          "unitPrice": 650.0,
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "FF-11223",
+      "serviceType": "Wash & Fold",
+      "status": "Washing",
+      "zone": "Zone B",
+      "pickupDate": "2026-11-03",
+      "discountPercent": 10,
+      "deliveryFee": 1000.0,
+      "items": [
+        {
+          "name": "Trousers",
+          "unitPrice": 1200.0,
+          "quantity": 1
+        },
+        {
+          "name": "Pillowcase",
+          "unitPrice": 300.0,
+          "quantity": 6
+        },
+        {
+          "name": "Bedsheet",
+          "unitPrice": 1500.0,
+          "quantity": 3
+        },
+        {
+          "name": "Jeans",
+          "unitPrice": 1100.0,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "FF-11224",
+      "serviceType": "Wash & Iron",
+      "status": "Picked up",
+      "zone": "Zone A",
+      "pickupDate": "2026-11-12",
+      "discountPercent": 0,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Shirt",
+          "unitPrice": 1000.0,
+          "quantity": 5
+        },
+        {
+          "name": "Native wear",
+          "unitPrice": 1850.0,
+          "quantity": 2
+        },
+        {
+          "name": "Trousers",
+          "unitPrice": 1350.0,
+          "quantity": 3
+        },
+        {
+          "name": "Gown",
+          "unitPrice": 2250.0,
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "FF-11225",
+      "serviceType": "Dry Clean",
+      "status": "Delivered",
+      "zone": "Zone C",
+      "pickupDate": "2026-11-09",
+      "discountPercent": 15,
+      "deliveryFee": 2000.0,
+      "items": [
+        {
+          "name": "Suit (2-piece)",
+          "unitPrice": 4500.0,
+          "quantity": 1
+        },
+        {
+          "name": "Blazer",
+          "unitPrice": 2750.0,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "FF-11226",
+      "serviceType": "Dry Clean",
+      "status": "Washing",
+      "zone": "Zone C",
+      "pickupDate": "2026-11-03",
+      "discountPercent": 0,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Blazer",
+          "unitPrice": 2750.0,
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "FF-11227",
+      "serviceType": "Wash & Fold",
+      "status": "Picked up",
+      "zone": "Zone B",
+      "pickupDate": "2026-11-02",
+      "discountPercent": 10,
+      "deliveryFee": 2000.0,
+      "items": [
+        {
+          "name": "Duvet",
+          "unitPrice": 3500.0,
+          "quantity": 5
+        }
+      ]
+    },
+    {
+      "id": "FF-11228",
+      "serviceType": "Wash & Fold",
+      "status": "Washing",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-09",
+      "discountPercent": 10,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Pillowcase",
+          "unitPrice": 300.0,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "FF-11229",
+      "serviceType": "Wash & Fold",
+      "status": "Washing",
+      "zone": "Zone B",
+      "pickupDate": "2026-11-26",
+      "discountPercent": 10,
+      "deliveryFee": 1000.0,
+      "items": [
+        {
+          "name": "Duvet",
+          "unitPrice": 3500.0,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "FF-11230",
+      "serviceType": "Wash & Iron",
+      "status": "Washing",
+      "zone": "Zone B",
+      "pickupDate": "2026-11-03",
+      "discountPercent": 0,
+      "deliveryFee": 0.0,
+      "items": [
+        {
+          "name": "Shirt",
+          "unitPrice": 1000.0,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "FF-11231",
+      "serviceType": "Wash & Iron",
+      "status": "Delivered",
+      "zone": "Zone B",
+      "pickupDate": "2026-11-21",
+      "discountPercent": 0,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Native wear",
+          "unitPrice": 1850.0,
+          "quantity": 4
+        },
+        {
+          "name": "Shirt",
+          "unitPrice": 1000.0,
+          "quantity": 6
+        },
+        {
+          "name": "Trousers",
+          "unitPrice": 1350.0,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "FF-11232",
+      "serviceType": "Wash & Fold",
+      "status": "Washing",
+      "zone": "Zone C",
+      "pickupDate": "2026-11-17",
+      "discountPercent": 0,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Duvet",
+          "unitPrice": 3500.0,
+          "quantity": 3
+        },
+        {
+          "name": "Jeans",
+          "unitPrice": 1100.0,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "FF-11233",
+      "serviceType": "Iron Only",
+      "status": "Washing",
+      "zone": "Zone B",
+      "pickupDate": "2026-11-20",
+      "discountPercent": 0,
+      "deliveryFee": 1000.0,
+      "items": [
+        {
+          "name": "Trousers",
+          "unitPrice": 500.0,
+          "quantity": 4
+        },
+        {
+          "name": "Native wear",
+          "unitPrice": 650.0,
+          "quantity": 5
+        },
+        {
+          "name": "Gown",
+          "unitPrice": 750.0,
+          "quantity": 5
+        }
+      ]
+    },
+    {
+      "id": "FF-11234",
+      "serviceType": "Dry Clean",
+      "status": "Picked up",
+      "zone": "Zone B",
+      "pickupDate": "2026-11-07",
+      "discountPercent": 0,
+      "deliveryFee": 0.0,
+      "items": [
+        {
+          "name": "Native wear",
+          "unitPrice": 1750.0,
+          "quantity": 1
+        },
+        {
+          "name": "Gown",
+          "unitPrice": 2000.0,
+          "quantity": 4
+        },
+        {
+          "name": "Blazer",
+          "unitPrice": 2750.0,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "FF-11235",
+      "serviceType": "Wash & Iron",
+      "status": "Washing",
+      "zone": "Zone C",
+      "pickupDate": "2026-11-16",
+      "discountPercent": 5,
+      "deliveryFee": 2000.0,
+      "items": [
+        {
+          "name": "Shirt",
+          "unitPrice": 1000.0,
+          "quantity": 3
+        },
+        {
+          "name": "Native wear",
+          "unitPrice": 1850.0,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "FF-11236",
+      "serviceType": "Wash & Iron",
+      "status": "Delivered",
+      "zone": "Zone A",
+      "pickupDate": "2026-11-13",
+      "discountPercent": 0,
+      "deliveryFee": 0.0,
+      "items": [
+        {
+          "name": "Trousers",
+          "unitPrice": 1350.0,
+          "quantity": 5
+        },
+        {
+          "name": "Native wear",
+          "unitPrice": 1850.0,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "FF-11237",
+      "serviceType": "Wash & Iron",
+      "status": "Washing",
+      "zone": "Zone C",
+      "pickupDate": "2026-11-19",
+      "discountPercent": 10,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Shirt",
+          "unitPrice": 1000.0,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "FF-11238",
+      "serviceType": "Iron Only",
+      "status": "Ready",
+      "zone": "Zone C",
+      "pickupDate": "2026-11-03",
+      "discountPercent": 15,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Shirt",
+          "unitPrice": 450.0,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "FF-11239",
+      "serviceType": "Wash & Fold",
+      "status": "Delivered",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-14",
+      "discountPercent": 0,
+      "deliveryFee": 0.0,
+      "items": [
+        {
+          "name": "Trousers",
+          "unitPrice": 1200.0,
+          "quantity": 5
+        }
+      ]
+    },
+    {
+      "id": "FF-11240",
+      "serviceType": "Iron Only",
+      "status": "Delivered",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-07",
+      "discountPercent": 0,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Gown",
+          "unitPrice": 750.0,
+          "quantity": 3
+        },
+        {
+          "name": "Native wear",
+          "unitPrice": 650.0,
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "FF-11241",
+      "serviceType": "Wash & Fold",
+      "status": "Delivered",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-27",
+      "discountPercent": 0,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Bedsheet",
+          "unitPrice": 1500.0,
+          "quantity": 6
+        }
+      ]
+    },
+    {
+      "id": "FF-11242",
+      "serviceType": "Wash & Fold",
+      "status": "Delivered",
+      "zone": "Zone A",
+      "pickupDate": "2026-11-23",
+      "discountPercent": 0,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Pillowcase",
+          "unitPrice": 300.0,
+          "quantity": 2
+        },
+        {
+          "name": "Bedsheet",
+          "unitPrice": 1500.0,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "FF-11243",
+      "serviceType": "Iron Only",
+      "status": "Ready",
+      "zone": "Zone A",
+      "pickupDate": "2026-11-05",
+      "discountPercent": 0,
+      "deliveryFee": 1000.0,
+      "items": [
+        {
+          "name": "Shirt",
+          "unitPrice": 450.0,
+          "quantity": 1
+        },
+        {
+          "name": "Gown",
+          "unitPrice": 750.0,
+          "quantity": 6
+        },
+        {
+          "name": "Native wear",
+          "unitPrice": 650.0,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "FF-11244",
+      "serviceType": "Wash & Fold",
+      "status": "Ready",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-23",
+      "discountPercent": 0,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Trousers",
+          "unitPrice": 1200.0,
+          "quantity": 1
+        },
+        {
+          "name": "Towel",
+          "unitPrice": 700.0,
+          "quantity": 6
+        }
+      ]
+    },
+    {
+      "id": "FF-11245",
+      "serviceType": "Wash & Iron",
+      "status": "Ready",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-20",
+      "discountPercent": 0,
+      "deliveryFee": 2000.0,
+      "items": [
+        {
+          "name": "Native wear",
+          "unitPrice": 1850.0,
+          "quantity": 2
+        },
+        {
+          "name": "Shirt",
+          "unitPrice": 1000.0,
+          "quantity": 1
+        },
+        {
+          "name": "Trousers",
+          "unitPrice": 1350.0,
+          "quantity": 6
+        }
+      ]
+    },
+    {
+      "id": "FF-11246",
+      "serviceType": "Iron Only",
+      "status": "Picked up",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-27",
+      "discountPercent": 15,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Gown",
+          "unitPrice": 750.0,
+          "quantity": 5
+        }
+      ]
+    },
+    {
+      "id": "FF-11247",
+      "serviceType": "Dry Clean",
+      "status": "Ready",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-06",
+      "discountPercent": 0,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Native wear",
+          "unitPrice": 1750.0,
+          "quantity": 5
+        }
+      ]
+    },
+    {
+      "id": "FF-11248",
+      "serviceType": "Dry Clean",
+      "status": "Washing",
+      "zone": "Zone C",
+      "pickupDate": "2026-11-16",
+      "discountPercent": 5,
+      "deliveryFee": 0.0,
+      "items": [
+        {
+          "name": "Blazer",
+          "unitPrice": 2750.0,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "FF-11249",
+      "serviceType": "Wash & Fold",
+      "status": "Delivered",
+      "zone": "Zone B",
+      "pickupDate": "2026-11-02",
+      "discountPercent": 0,
+      "deliveryFee": 1000.0,
+      "items": [
+        {
+          "name": "Trousers",
+          "unitPrice": 1200.0,
+          "quantity": 6
+        },
+        {
+          "name": "Duvet",
+          "unitPrice": 3500.0,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "FF-11250",
+      "serviceType": "Wash & Iron",
+      "status": "Picked up",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-18",
+      "discountPercent": 10,
+      "deliveryFee": 1000.0,
+      "items": [
+        {
+          "name": "Shirt",
+          "unitPrice": 1000.0,
+          "quantity": 5
+        },
+        {
+          "name": "Native wear",
+          "unitPrice": 1850.0,
+          "quantity": 6
+        },
+        {
+          "name": "Gown",
+          "unitPrice": 2250.0,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "FF-11251",
+      "serviceType": "Iron Only",
+      "status": "Ready",
+      "zone": "Zone C",
+      "pickupDate": "2026-11-28",
+      "discountPercent": 15,
+      "deliveryFee": 2000.0,
+      "items": [
+        {
+          "name": "Native wear",
+          "unitPrice": 650.0,
+          "quantity": 4
+        },
+        {
+          "name": "Gown",
+          "unitPrice": 750.0,
+          "quantity": 6
+        },
+        {
+          "name": "Shirt",
+          "unitPrice": 450.0,
+          "quantity": 5
+        }
+      ]
+    },
+    {
+      "id": "FF-11252",
+      "serviceType": "Wash & Iron",
+      "status": "Delivered",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-07",
+      "discountPercent": 0,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Shirt",
+          "unitPrice": 1000.0,
+          "quantity": 1
+        },
+        {
+          "name": "Gown",
+          "unitPrice": 2250.0,
+          "quantity": 6
+        }
+      ]
+    },
+    {
+      "id": "FF-11253",
+      "serviceType": "Dry Clean",
+      "status": "Picked up",
+      "zone": "Zone C",
+      "pickupDate": "2026-11-25",
+      "discountPercent": 5,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Suit (2-piece)",
+          "unitPrice": 4500.0,
+          "quantity": 5
+        }
+      ]
+    },
+    {
+      "id": "FF-11254",
+      "serviceType": "Wash & Fold",
+      "status": "Picked up",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-10",
+      "discountPercent": 0,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Shirt",
+          "unitPrice": 800.0,
+          "quantity": 1
+        },
+        {
+          "name": "Towel",
+          "unitPrice": 700.0,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "FF-11255",
+      "serviceType": "Wash & Iron",
+      "status": "Ready",
+      "zone": "Zone C",
+      "pickupDate": "2026-11-26",
+      "discountPercent": 0,
+      "deliveryFee": 2000.0,
+      "items": [
+        {
+          "name": "Trousers",
+          "unitPrice": 1350.0,
+          "quantity": 2
+        },
+        {
+          "name": "Shirt",
+          "unitPrice": 1000.0,
+          "quantity": 6
+        },
+        {
+          "name": "Gown",
+          "unitPrice": 2250.0,
+          "quantity": 4
+        },
+        {
+          "name": "Native wear",
+          "unitPrice": 1850.0,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "FF-11256",
+      "serviceType": "Wash & Fold",
+      "status": "Delivered",
+      "zone": "Zone B",
+      "pickupDate": "2026-11-20",
+      "discountPercent": 0,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Jeans",
+          "unitPrice": 1100.0,
+          "quantity": 1
+        },
+        {
+          "name": "Bedsheet",
+          "unitPrice": 1500.0,
+          "quantity": 3
+        },
+        {
+          "name": "Shirt",
+          "unitPrice": 800.0,
+          "quantity": 5
+        }
+      ]
+    },
+    {
+      "id": "FF-11257",
+      "serviceType": "Wash & Iron",
+      "status": "Picked up",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-11",
+      "discountPercent": 10,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Trousers",
+          "unitPrice": 1350.0,
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "FF-11258",
+      "serviceType": "Dry Clean",
+      "status": "Picked up",
+      "zone": "Zone B",
+      "pickupDate": "2026-11-09",
+      "discountPercent": 0,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Native wear",
+          "unitPrice": 1750.0,
+          "quantity": 6
+        },
+        {
+          "name": "Blazer",
+          "unitPrice": 2750.0,
+          "quantity": 6
+        },
+        {
+          "name": "Gown",
+          "unitPrice": 2000.0,
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "FF-11259",
+      "serviceType": "Wash & Fold",
+      "status": "Ready",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-02",
+      "discountPercent": 10,
+      "deliveryFee": 2000.0,
+      "items": [
+        {
+          "name": "Bedsheet",
+          "unitPrice": 1500.0,
+          "quantity": 6
+        },
+        {
+          "name": "Duvet",
+          "unitPrice": 3500.0,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "FF-11260",
+      "serviceType": "Iron Only",
+      "status": "Ready",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-03",
+      "discountPercent": 0,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Native wear",
+          "unitPrice": 650.0,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "FF-11261",
+      "serviceType": "Dry Clean",
+      "status": "Delivered",
+      "zone": "Zone C",
+      "pickupDate": "2026-11-12",
+      "discountPercent": 12.5,
+      "deliveryFee": 0.0,
+      "items": [
+        {
+          "name": "Suit (2-piece)",
+          "unitPrice": 4500.0,
+          "quantity": 3
+        },
+        {
+          "name": "Native wear",
+          "unitPrice": 1750.0,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "FF-11262",
+      "serviceType": "Iron Only",
+      "status": "Ready",
+      "zone": "Zone C",
+      "pickupDate": "2026-11-26",
+      "discountPercent": 0,
+      "deliveryFee": 0.0,
+      "items": [
+        {
+          "name": "Native wear",
+          "unitPrice": 650.0,
+          "quantity": 5
+        },
+        {
+          "name": "Gown",
+          "unitPrice": 750.0,
+          "quantity": 3
+        },
+        {
+          "name": "Shirt",
+          "unitPrice": 450.0,
+          "quantity": 2
+        },
+        {
+          "name": "Trousers",
+          "unitPrice": 500.0,
+          "quantity": 5
+        }
+      ]
+    },
+    {
+      "id": "FF-11263",
+      "serviceType": "Wash & Fold",
+      "status": "Picked up",
+      "zone": "Zone B",
+      "pickupDate": "2026-11-16",
+      "discountPercent": 0,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Bedsheet",
+          "unitPrice": 1500.0,
+          "quantity": 3
+        },
+        {
+          "name": "Pillowcase",
+          "unitPrice": 300.0,
+          "quantity": 1
+        },
+        {
+          "name": "Towel",
+          "unitPrice": 700.0,
+          "quantity": 1
+        },
+        {
+          "name": "Jeans",
+          "unitPrice": 1100.0,
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "FF-11264",
+      "serviceType": "Wash & Fold",
+      "status": "Washing",
+      "zone": "Zone A",
+      "pickupDate": "2026-11-24",
+      "discountPercent": 12.5,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Trousers",
+          "unitPrice": 1200.0,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "FF-11265",
+      "serviceType": "Iron Only",
+      "status": "Ready",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-02",
+      "discountPercent": 0,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Shirt",
+          "unitPrice": 450.0,
+          "quantity": 6
+        },
+        {
+          "name": "Trousers",
+          "unitPrice": 500.0,
+          "quantity": 2
+        },
+        {
+          "name": "Native wear",
+          "unitPrice": 650.0,
+          "quantity": 3
+        },
+        {
+          "name": "Gown",
+          "unitPrice": 750.0,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "FF-11266",
+      "serviceType": "Wash & Iron",
+      "status": "Washing",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-16",
+      "discountPercent": 0,
+      "deliveryFee": 0.0,
+      "items": [
+        {
+          "name": "Gown",
+          "unitPrice": 2250.0,
+          "quantity": 1
+        },
+        {
+          "name": "Native wear",
+          "unitPrice": 1850.0,
+          "quantity": 4
+        },
+        {
+          "name": "Shirt",
+          "unitPrice": 1000.0,
+          "quantity": 6
+        },
+        {
+          "name": "Trousers",
+          "unitPrice": 1350.0,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "FF-11267",
+      "serviceType": "Wash & Iron",
+      "status": "Delivered",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-25",
+      "discountPercent": 5,
+      "deliveryFee": 2000.0,
+      "items": [
+        {
+          "name": "Gown",
+          "unitPrice": 2250.0,
+          "quantity": 2
+        },
+        {
+          "name": "Native wear",
+          "unitPrice": 1850.0,
+          "quantity": 6
+        },
+        {
+          "name": "Trousers",
+          "unitPrice": 1350.0,
+          "quantity": 5
+        }
+      ]
+    },
+    {
+      "id": "FF-11268",
+      "serviceType": "Wash & Fold",
+      "status": "Delivered",
+      "zone": "Zone B",
+      "pickupDate": "2026-11-03",
+      "discountPercent": 10,
+      "deliveryFee": 1000.0,
+      "items": [
+        {
+          "name": "Towel",
+          "unitPrice": 700.0,
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "FF-11269",
+      "serviceType": "Dry Clean",
+      "status": "Picked up",
+      "zone": "Zone C",
+      "pickupDate": "2026-11-02",
+      "discountPercent": 0,
+      "deliveryFee": 2000.0,
+      "items": [
+        {
+          "name": "Native wear",
+          "unitPrice": 1750.0,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "FF-11270",
+      "serviceType": "Iron Only",
+      "status": "Delivered",
+      "zone": "Zone C",
+      "pickupDate": "2026-11-22",
+      "discountPercent": 0,
+      "deliveryFee": 0.0,
+      "items": [
+        {
+          "name": "Shirt",
+          "unitPrice": 450.0,
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "FF-11271",
+      "serviceType": "Iron Only",
+      "status": "Delivered",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-23",
+      "discountPercent": 0,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Native wear",
+          "unitPrice": 650.0,
+          "quantity": 6
+        },
+        {
+          "name": "Trousers",
+          "unitPrice": 500.0,
+          "quantity": 2
+        },
+        {
+          "name": "Gown",
+          "unitPrice": 750.0,
+          "quantity": 5
+        },
+        {
+          "name": "Shirt",
+          "unitPrice": 450.0,
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "FF-11272",
+      "serviceType": "Iron Only",
+      "status": "Picked up",
+      "zone": "Zone B",
+      "pickupDate": "2026-11-08",
+      "discountPercent": 0,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Native wear",
+          "unitPrice": 650.0,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "FF-11273",
+      "serviceType": "Iron Only",
+      "status": "Ready",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-24",
+      "discountPercent": 0,
+      "deliveryFee": 0.0,
+      "items": [
+        {
+          "name": "Shirt",
+          "unitPrice": 450.0,
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "FF-11274",
+      "serviceType": "Iron Only",
+      "status": "Picked up",
+      "zone": "Zone A",
+      "pickupDate": "2026-11-09",
+      "discountPercent": 0,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Native wear",
+          "unitPrice": 650.0,
+          "quantity": 6
+        },
+        {
+          "name": "Shirt",
+          "unitPrice": 450.0,
+          "quantity": 6
+        },
+        {
+          "name": "Trousers",
+          "unitPrice": 500.0,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "FF-11275",
+      "serviceType": "Iron Only",
+      "status": "Delivered",
+      "zone": "Zone B",
+      "pickupDate": "2026-11-23",
+      "discountPercent": 0,
+      "deliveryFee": 0.0,
+      "items": [
+        {
+          "name": "Native wear",
+          "unitPrice": 650.0,
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "FF-11276",
+      "serviceType": "Iron Only",
+      "status": "Delivered",
+      "zone": "Zone C",
+      "pickupDate": "2026-11-12",
+      "discountPercent": 5,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Gown",
+          "unitPrice": 750.0,
+          "quantity": 2
+        },
+        {
+          "name": "Trousers",
+          "unitPrice": 500.0,
+          "quantity": 5
+        },
+        {
+          "name": "Shirt",
+          "unitPrice": 450.0,
+          "quantity": 4
+        },
+        {
+          "name": "Native wear",
+          "unitPrice": 650.0,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "FF-11277",
+      "serviceType": "Wash & Fold",
+      "status": "Washing",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-21",
+      "discountPercent": 0,
+      "deliveryFee": 1000.0,
+      "items": [
+        {
+          "name": "Duvet",
+          "unitPrice": 3500.0,
+          "quantity": 6
+        },
+        {
+          "name": "Towel",
+          "unitPrice": 700.0,
+          "quantity": 6
+        },
+        {
+          "name": "Jeans",
+          "unitPrice": 1100.0,
+          "quantity": 4
+        },
+        {
+          "name": "Pillowcase",
+          "unitPrice": 300.0,
+          "quantity": 5
+        }
+      ]
+    },
+    {
+      "id": "FF-11278",
+      "serviceType": "Wash & Iron",
+      "status": "Ready",
+      "zone": "Zone C",
+      "pickupDate": "2026-11-23",
+      "discountPercent": 12.5,
+      "deliveryFee": 0.0,
+      "items": [
+        {
+          "name": "Trousers",
+          "unitPrice": 1350.0,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "FF-11279",
+      "serviceType": "Iron Only",
+      "status": "Washing",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-05",
+      "discountPercent": 10,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Trousers",
+          "unitPrice": 500.0,
+          "quantity": 2
+        },
+        {
+          "name": "Native wear",
+          "unitPrice": 650.0,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "FF-11280",
+      "serviceType": "Iron Only",
+      "status": "Picked up",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-17",
+      "discountPercent": 10,
+      "deliveryFee": 1000.0,
+      "items": [
+        {
+          "name": "Shirt",
+          "unitPrice": 450.0,
+          "quantity": 5
+        }
+      ]
+    },
+    {
+      "id": "FF-11281",
+      "serviceType": "Wash & Iron",
+      "status": "Picked up",
+      "zone": "Zone A",
+      "pickupDate": "2026-11-21",
+      "discountPercent": 0,
+      "deliveryFee": 0.0,
+      "items": [
+        {
+          "name": "Trousers",
+          "unitPrice": 1350.0,
+          "quantity": 6
+        },
+        {
+          "name": "Shirt",
+          "unitPrice": 1000.0,
+          "quantity": 3
+        },
+        {
+          "name": "Native wear",
+          "unitPrice": 1850.0,
+          "quantity": 4
+        },
+        {
+          "name": "Gown",
+          "unitPrice": 2250.0,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "FF-11282",
+      "serviceType": "Iron Only",
+      "status": "Delivered",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-21",
+      "discountPercent": 10,
+      "deliveryFee": 2000.0,
+      "items": [
+        {
+          "name": "Shirt",
+          "unitPrice": 450.0,
+          "quantity": 5
+        },
+        {
+          "name": "Gown",
+          "unitPrice": 750.0,
+          "quantity": 6
+        },
+        {
+          "name": "Native wear",
+          "unitPrice": 650.0,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "FF-11283",
+      "serviceType": "Dry Clean",
+      "status": "Picked up",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-26",
+      "discountPercent": 5,
+      "deliveryFee": 1000.0,
+      "items": [
+        {
+          "name": "Gown",
+          "unitPrice": 2000.0,
+          "quantity": 3
+        },
+        {
+          "name": "Native wear",
+          "unitPrice": 1750.0,
+          "quantity": 1
+        },
+        {
+          "name": "Agbada (3-piece)",
+          "unitPrice": 6000.0,
+          "quantity": 6
+        }
+      ]
+    },
+    {
+      "id": "FF-11284",
+      "serviceType": "Dry Clean",
+      "status": "Delivered",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-05",
+      "discountPercent": 15,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Suit (2-piece)",
+          "unitPrice": 4500.0,
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "FF-11285",
+      "serviceType": "Wash & Iron",
+      "status": "Picked up",
+      "zone": "Zone A",
+      "pickupDate": "2026-11-11",
+      "discountPercent": 10,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Native wear",
+          "unitPrice": 1850.0,
+          "quantity": 3
+        },
+        {
+          "name": "Trousers",
+          "unitPrice": 1350.0,
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "FF-11286",
+      "serviceType": "Wash & Fold",
+      "status": "Washing",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-07",
+      "discountPercent": 0,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Shirt",
+          "unitPrice": 800.0,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "FF-11287",
+      "serviceType": "Iron Only",
+      "status": "Ready",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-12",
+      "discountPercent": 15,
+      "deliveryFee": 0.0,
+      "items": [
+        {
+          "name": "Gown",
+          "unitPrice": 750.0,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "FF-11288",
+      "serviceType": "Dry Clean",
+      "status": "Picked up",
+      "zone": "Zone B",
+      "pickupDate": "2026-11-05",
+      "discountPercent": 0,
+      "deliveryFee": 0.0,
+      "items": [
+        {
+          "name": "Agbada (3-piece)",
+          "unitPrice": 6000.0,
+          "quantity": 6
+        }
+      ]
+    },
+    {
+      "id": "FF-11289",
+      "serviceType": "Iron Only",
+      "status": "Delivered",
+      "zone": "Zone A",
+      "pickupDate": "2026-11-07",
+      "discountPercent": 12.5,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Shirt",
+          "unitPrice": 450.0,
+          "quantity": 3
+        },
+        {
+          "name": "Native wear",
+          "unitPrice": 650.0,
+          "quantity": 6
+        },
+        {
+          "name": "Trousers",
+          "unitPrice": 500.0,
+          "quantity": 2
+        },
+        {
+          "name": "Gown",
+          "unitPrice": 750.0,
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "FF-11290",
+      "serviceType": "Wash & Iron",
+      "status": "Ready",
+      "zone": "Zone A",
+      "pickupDate": "2026-11-12",
+      "discountPercent": 10,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Gown",
+          "unitPrice": 2250.0,
+          "quantity": 2
+        },
+        {
+          "name": "Trousers",
+          "unitPrice": 1350.0,
+          "quantity": 6
+        },
+        {
+          "name": "Shirt",
+          "unitPrice": 1000.0,
+          "quantity": 1
+        },
+        {
+          "name": "Native wear",
+          "unitPrice": 1850.0,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "FF-11291",
+      "serviceType": "Wash & Iron",
+      "status": "Picked up",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-03",
+      "discountPercent": 0,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Shirt",
+          "unitPrice": 1000.0,
+          "quantity": 6
+        }
+      ]
+    },
+    {
+      "id": "FF-11292",
+      "serviceType": "Iron Only",
+      "status": "Delivered",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-17",
+      "discountPercent": 0,
+      "deliveryFee": 2000.0,
+      "items": [
+        {
+          "name": "Gown",
+          "unitPrice": 750.0,
+          "quantity": 5
+        }
+      ]
+    },
+    {
+      "id": "FF-11293",
+      "serviceType": "Dry Clean",
+      "status": "Delivered",
+      "zone": "Zone C",
+      "pickupDate": "2026-11-26",
+      "discountPercent": 0,
+      "deliveryFee": 1500.0,
+      "items": [
+        {
+          "name": "Agbada (3-piece)",
+          "unitPrice": 6000.0,
+          "quantity": 6
+        },
+        {
+          "name": "Native wear",
+          "unitPrice": 1750.0,
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "FF-11294",
+      "serviceType": "Iron Only",
+      "status": "Washing",
+      "zone": "Zone A",
+      "pickupDate": "2026-11-19",
+      "discountPercent": 0,
+      "deliveryFee": 0.0,
+      "items": [
+        {
+          "name": "Gown",
+          "unitPrice": 750.0,
+          "quantity": 4
+        },
+        {
+          "name": "Trousers",
+          "unitPrice": 500.0,
+          "quantity": 5
+        },
+        {
+          "name": "Native wear",
+          "unitPrice": 650.0,
+          "quantity": 6
+        }
+      ]
+    },
+    {
+      "id": "FF-11295",
+      "serviceType": "Dry Clean",
+      "status": "Picked up",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-13",
+      "discountPercent": 0,
+      "deliveryFee": 0.0,
+      "items": [
+        {
+          "name": "Agbada (3-piece)",
+          "unitPrice": 6000.0,
+          "quantity": 5
+        },
+        {
+          "name": "Gown",
+          "unitPrice": 2000.0,
+          "quantity": 4
+        },
+        {
+          "name": "Suit (2-piece)",
+          "unitPrice": 4500.0,
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "FF-11296",
+      "serviceType": "Iron Only",
+      "status": "Ready",
+      "zone": "Zone C",
+      "pickupDate": "2026-11-18",
+      "discountPercent": 10,
+      "deliveryFee": 1000.0,
+      "items": [
+        {
+          "name": "Native wear",
+          "unitPrice": 650.0,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "FF-11297",
+      "serviceType": "Dry Clean",
+      "status": "Delivered",
+      "zone": "Zone A",
+      "pickupDate": "2026-11-20",
+      "discountPercent": 0,
+      "deliveryFee": 2000.0,
+      "items": [
+        {
+          "name": "Gown",
+          "unitPrice": 2000.0,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "FF-11298",
+      "serviceType": "Iron Only",
+      "status": "Ready",
+      "zone": "Zone D",
+      "pickupDate": "2026-11-25",
+      "discountPercent": 10,
+      "deliveryFee": 2000.0,
+      "items": [
+        {
+          "name": "Gown",
+          "unitPrice": 750.0,
+          "quantity": 4
+        },
+        {
+          "name": "Native wear",
+          "unitPrice": 650.0,
+          "quantity": 2
+        },
+        {
+          "name": "Shirt",
+          "unitPrice": 450.0,
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "FF-11299",
+      "serviceType": "Dry Clean",
+      "status": "Washing",
+      "zone": "Zone A",
+      "pickupDate": "2026-11-03",
+      "discountPercent": 10,
+      "deliveryFee": 2000.0,
+      "items": [
+        {
+          "name": "Agbada (3-piece)",
+          "unitPrice": 6000.0,
+          "quantity": 2
+        },
+        {
+          "name": "Gown",
+          "unitPrice": 2000.0,
+          "quantity": 3
+        },
+        {
+          "name": "Suit (2-piece)",
+          "unitPrice": 4500.0,
+          "quantity": 3
+        },
+        {
+          "name": "Native wear",
+          "unitPrice": 1750.0,
+          "quantity": 6
+        }
+      ]
+    }
+  ]
+}
