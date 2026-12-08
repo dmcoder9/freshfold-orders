@@ -17,7 +17,7 @@ void main() {
     );
 
     // 3,200 + 240 VAT + 1,500 delivery
-    expect(order.total, 4940);
+    expect(order.total, 494000);
   });
 
   test('item count adds up quantities', () {

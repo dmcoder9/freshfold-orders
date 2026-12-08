@@ -1,9 +1,11 @@
-const double vatRate = 0.075; // Nigerian VAT, 7.5%
+import 'package:freshfold_orders/pricing/rounding.dart';
 
 class OrderItem {
   final String name;
   final double unitPrice; // in naira, as sent by the backend
   final int quantity;
+  int get unitKobo => (unitPrice * 100).round();
+  int get lineKobo => unitKobo * quantity;
 
   const OrderItem({
     required this.name,
@@ -54,12 +56,12 @@ class Order {
 
   int get itemCount => items.fold(0, (sum, item) => sum + item.quantity);
 
-  double get subtotal =>
-      items.fold(0.0, (sum, item) => sum + item.unitPrice * item.quantity);
+  int get subtotal => items.fold(0, (s, i) => s + i.lineKobo);
+  int get discount => items.fold(0, (s, i) => s + _discountOn(i.lineKobo));
+  int get vat => items.fold(0, (s, i) => s + divRound((i.lineKobo - _discountOn(i.lineKobo)) * 75, 1000));
+  int get deliveryKobo => (deliveryFee * 100).round();
 
-  double get discount => subtotal * discountPercent / 100;
+  int get total => subtotal - discount + vat + deliveryKobo;
 
-  double get vat => (subtotal - discount) * vatRate;
-
-  double get total => subtotal - discount + vat + deliveryFee;
+  int _discountOn(int kobo) => divRound(kobo * (discountPercent * 100).round(), 10000);
 }

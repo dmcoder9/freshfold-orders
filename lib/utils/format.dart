@@ -1,5 +1,5 @@
-String formatNaira(double amount) {
-  final parts = amount.toStringAsFixed(2).split('.');
+String formatNaira(int kobo) {
+  final parts = ['${kobo ~/ 100}', '${kobo % 100}'.padLeft(2, '0')];
   final whole = parts[0];
   final buffer = StringBuffer();
   for (var i = 0; i < whole.length; i++) {
